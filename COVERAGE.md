@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2026-11-28T10:53:44+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2026-11-29T00:02:04+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|

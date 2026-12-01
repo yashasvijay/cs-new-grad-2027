@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2026-11-30T14:35:13+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2026-12-01T05:01:43+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|
@@ -555,7 +555,7 @@ Snapshot: 2026-11-30T14:35:13+00:00. Planned employers are not monitored. Curren
 | Radiant Industries | monitored | healthy | False |
 | Commure | monitored | healthy | False |
 | SEP | monitored | healthy | False |
-| Cursor / Anysphere | monitored | healthy | False |
+| Cursor / Anysphere | monitored | failed | True |
 | Arch | configured | failed | True |
 | Solace | monitored | healthy | False |
 | Zip | monitored | healthy | False |

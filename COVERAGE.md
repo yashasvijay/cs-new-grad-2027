@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2026-12-01T05:01:43+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2026-12-01T23:42:58+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|
@@ -89,7 +89,7 @@ Snapshot: 2026-12-01T05:01:43+00:00. Planned employers are not monitored. Curren
 | C.H. Robinson | planned | not checked | True |
 | Cadence Design Systems | planned | not checked | True |
 | Camden Property Trust | planned | not checked | True |
-| Capital One | monitored | healthy | False |
+| Capital One | monitored | failed | True |
 | Cardinal Health | planned | not checked | True |
 | Carnival Corporation | planned | not checked | True |
 | Carrier Global | planned | not checked | True |
@@ -364,13 +364,13 @@ Snapshot: 2026-12-01T05:01:43+00:00. Planned employers are not monitored. Curren
 | Nordson Corporation | planned | not checked | True |
 | Norfolk Southern | planned | not checked | True |
 | Northern Trust | planned | not checked | True |
-| Northrop Grumman | monitored | healthy | False |
+| Northrop Grumman | monitored | failed | True |
 | Norwegian Cruise Line Holdings | planned | not checked | True |
 | Notion | monitored | healthy | False |
 | NRG Energy | planned | not checked | True |
 | Nucor | planned | not checked | True |
 | Nuro | monitored | healthy | False |
-| Nvidia | monitored | healthy | False |
+| Nvidia | monitored | failed | True |
 | NVR, Inc. | planned | not checked | True |
 | NXP Semiconductors | planned | not checked | True |
 | O'Reilly Automotive | planned | not checked | True |
@@ -436,7 +436,7 @@ Snapshot: 2026-12-01T05:01:43+00:00. Planned employers are not monitored. Curren
 | Roper Technologies | planned | not checked | True |
 | Ross Stores | planned | not checked | True |
 | Royal Caribbean Group | planned | not checked | True |
-| RTX Corporation | monitored | healthy | False |
+| RTX Corporation | monitored | failed | True |
 | S&P Global | planned | not checked | True |
 | Salesforce | planned | not checked | True |
 | Sandisk | planned | not checked | True |
@@ -461,7 +461,7 @@ Snapshot: 2026-12-01T05:01:43+00:00. Planned employers are not monitored. Curren
 | Southwest Airlines | planned | not checked | True |
 | Stanley Black & Decker | planned | not checked | True |
 | Starbucks | planned | not checked | True |
-| State Street Corporation | monitored | healthy | False |
+| State Street Corporation | monitored | failed | True |
 | Steel Dynamics | planned | not checked | True |
 | Steris | planned | not checked | True |
 | Stripe | monitored | healthy | False |
@@ -519,7 +519,7 @@ Snapshot: 2026-12-01T05:01:43+00:00. Planned employers are not monitored. Curren
 | Vertiv | planned | not checked | True |
 | Viatris | planned | not checked | True |
 | Vici Properties | planned | not checked | True |
-| Visa Inc. | monitored | healthy | False |
+| Visa Inc. | monitored | failed | True |
 | Vistra Corp. | planned | not checked | True |
 | Vivmark Residential | planned | not checked | True |
 | Vulcan Materials Company | planned | not checked | True |

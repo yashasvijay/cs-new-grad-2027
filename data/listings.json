@@ -107,33 +107,6 @@
       "secondary_reasons": []
     },
     {
-      "id": "8949388002",
-      "requisition_id": "R9323",
-      "title": "Software Engineer I, Commerce",
-      "location": "Seattle, WA",
-      "employment_type": "unknown",
-      "url": "https://job-boards.greenhouse.io/twitch/jobs/8949388002",
-      "employer_posted_at": null,
-      "employer_published_at": "2026-11-17T19:30:12-05:00",
-      "employer_updated_at": "2026-11-17T19:30:12-05:00",
-      "source": "greenhouse",
-      "source_links": [
-        "https://job-boards.greenhouse.io/twitch/jobs/8934067002",
-        "https://job-boards.greenhouse.io/twitch/jobs/8949388002"
-      ],
-      "employer": "Twitch",
-      "employer_id": "twitch",
-      "first_seen_at": "2026-11-20T08:12:42+00:00",
-      "tracker_published_at": "2026-11-20T08:12:42+00:00",
-      "status": "open",
-      "eligibility": "general entry-level — review 2027 eligibility",
-      "employment": "full-time unverified — review",
-      "evidence": "engineer i",
-      "review_required": true,
-      "listing_section": "general_early_career",
-      "secondary_reasons": []
-    },
-    {
       "id": "8384186",
       "requisition_id": "48577",
       "title": "[2027] Data Scientist - PhD Early Career - Safety",
@@ -142,7 +115,7 @@
       "url": "https://careers.roblox.com/jobs/8384186?gh_jid=8384186",
       "employer_posted_at": null,
       "employer_published_at": "2026-11-16T18:30:43-05:00",
-      "employer_updated_at": "2026-11-30T14:37:18-05:00",
+      "employer_updated_at": "2026-12-01T02:35:52-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://careers.roblox.com/jobs/8384186?gh_jid=8384186"
@@ -188,6 +161,33 @@
       "secondary_reasons": []
     },
     {
+      "id": "8934067002",
+      "requisition_id": "R9323",
+      "title": "Software Engineer I, Commerce",
+      "location": "San Francisco, CA",
+      "employment_type": "unknown",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8934067002",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-11-11T13:39:50-05:00",
+      "employer_updated_at": "2026-11-11T13:39:50-05:00",
+      "source": "greenhouse",
+      "source_links": [
+        "https://job-boards.greenhouse.io/twitch/jobs/8934067002",
+        "https://job-boards.greenhouse.io/twitch/jobs/8949388002"
+      ],
+      "employer": "Twitch",
+      "employer_id": "twitch",
+      "first_seen_at": "2026-11-20T08:12:42+00:00",
+      "tracker_published_at": "2026-11-20T08:12:42+00:00",
+      "status": "open",
+      "eligibility": "general entry-level — review 2027 eligibility",
+      "employment": "full-time unverified — review",
+      "evidence": "engineer i",
+      "review_required": true,
+      "listing_section": "general_early_career",
+      "secondary_reasons": []
+    },
+    {
       "id": "5270839007",
       "requisition_id": "16741",
       "title": "2027 New Grad Information Security Engineer",
@@ -214,15 +214,15 @@
       "secondary_reasons": []
     },
     {
-      "id": "8931343002",
+      "id": "8931345002",
       "requisition_id": "R9319",
       "title": "Software Dev Engineer I - Security Platform",
-      "location": "Seattle, WA",
+      "location": "Irvine, CA",
       "employment_type": "unknown",
-      "url": "https://job-boards.greenhouse.io/twitch/jobs/8931343002",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8931345002",
       "employer_posted_at": null,
-      "employer_published_at": "2026-11-04T18:49:58-05:00",
-      "employer_updated_at": "2026-11-04T18:49:58-05:00",
+      "employer_published_at": "2026-11-04T18:50:00-05:00",
+      "employer_updated_at": "2026-11-04T18:50:00-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://job-boards.greenhouse.io/twitch/jobs/8929545002",
@@ -908,7 +908,7 @@
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8163709",
       "employer_posted_at": null,
       "employer_published_at": "2026-09-04T06:21:45-04:00",
-      "employer_updated_at": "2026-11-04T16:15:15-05:00",
+      "employer_updated_at": "2026-12-01T13:33:03-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://job-boards.greenhouse.io/doordashusa/jobs/8163709"
@@ -5047,8 +5047,8 @@
       "id": "capital-one",
       "name": "Capital One",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "capitalone.wd12.myworkdayjobs.com",
@@ -5062,7 +5062,7 @@
         "provenance": "https://capitalone.wd12.myworkdayjobs.com/Capital_One",
         "scope": "Configured keyword searches on this board; other boards and untagged postings may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "cardinal-health",
@@ -7700,8 +7700,8 @@
       "id": "northrop-grumman",
       "name": "Northrop Grumman",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "ngc.wd1.myworkdayjobs.com",
@@ -7713,7 +7713,7 @@
         "provenance": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Alabama-Huntsville/Associate-Software-Engineer---Software-Engineer_R10249088",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "norwegian-cruise-line-holdings",
@@ -7772,8 +7772,8 @@
       "id": "nvidia",
       "name": "Nvidia",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "nvidia.wd5.myworkdayjobs.com",
@@ -7785,7 +7785,7 @@
         "provenance": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DGX-Cloud-AI-Infrastructure---New-College-Grad-2026_JR2026477",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "nvr-inc",
@@ -8422,8 +8422,8 @@
       "id": "rtx-corporation",
       "name": "RTX Corporation",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "globalhr.wd5.myworkdayjobs.com",
@@ -8435,7 +8435,7 @@
         "provenance": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Software-Engineer-I--Onsite-_01877495",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "s-p-global",
@@ -8686,8 +8686,8 @@
       "id": "state-street-corporation",
       "name": "State Street Corporation",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "statestreet.wd1.myworkdayjobs.com",
@@ -8699,7 +8699,7 @@
         "provenance": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Junior-Software-Engineer_R-797359-2",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "steel-dynamics",
@@ -9238,8 +9238,8 @@
       "id": "visa-inc",
       "name": "Visa Inc.",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "visa.wd5.myworkdayjobs.com",
@@ -9253,7 +9253,7 @@
         "provenance": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers",
         "scope": "Configured keyword searches on this board; other boards and untagged postings may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "vistra-corp",
@@ -9686,5 +9686,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2026-12-01T05:01:43+00:00"
+  "snapshot_at": "2026-12-01T23:42:58+00:00"
 }

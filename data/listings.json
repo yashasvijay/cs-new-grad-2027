@@ -1,6 +1,32 @@
 {
   "jobs": [
     {
+      "id": "8971865002",
+      "requisition_id": "R9352",
+      "title": "Software Engineer I, Ads",
+      "location": "San Francisco, CA",
+      "employment_type": "unknown",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8971865002",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-12-04T13:45:32-05:00",
+      "employer_updated_at": "2026-12-04T13:45:32-05:00",
+      "source": "greenhouse",
+      "source_links": [
+        "https://job-boards.greenhouse.io/twitch/jobs/8971865002"
+      ],
+      "employer": "Twitch",
+      "employer_id": "twitch",
+      "first_seen_at": "2026-12-04T19:03:39+00:00",
+      "tracker_published_at": "2026-12-04T19:03:39+00:00",
+      "status": "open",
+      "eligibility": "general entry-level — review 2027 eligibility",
+      "employment": "full-time unverified — review",
+      "evidence": "engineer i",
+      "review_required": true,
+      "listing_section": "general_early_career",
+      "secondary_reasons": []
+    },
+    {
       "id": "112db84e3f3c100164aaad3df2bc0000",
       "requisition_id": "R173575",
       "title": "2027 University Graduate - Machine Learning Engineer",
@@ -2179,34 +2205,6 @@
       "secondary_reasons": []
     },
     {
-      "id": "8360415",
-      "requisition_id": "M-2079",
-      "title": "Systems Engineering, New Grad 2027",
-      "location": "Mountain View, California (HQ)",
-      "employment_type": "unknown",
-      "url": "https://nuro.ai/careersitem?gh_jid=8360415",
-      "employer_posted_at": null,
-      "employer_published_at": "2026-11-12T14:34:27-05:00",
-      "employer_updated_at": "2026-11-12T14:34:27-05:00",
-      "source": "greenhouse",
-      "source_links": [
-        "https://nuro.ai/careersitem?gh_jid=8360415"
-      ],
-      "employer": "Nuro",
-      "employer_id": "nuro",
-      "first_seen_at": "2026-11-20T08:12:42+00:00",
-      "tracker_published_at": "2026-11-20T08:12:42+00:00",
-      "status": "missing — verification pending",
-      "eligibility": "2027 mentioned — review requirements",
-      "employment": "full-time unverified — review",
-      "evidence": "systems engineering, new grad 2027",
-      "review_required": true,
-      "listing_section": "secondary",
-      "secondary_reasons": [
-        "verification_pending"
-      ]
-    },
-    {
       "id": "25999",
       "requisition_id": "25999",
       "employer": "Atlassian",
@@ -2471,6 +2469,34 @@
       "eligibility": "general entry-level — review 2027 eligibility",
       "employment": "full-time unverified — review",
       "evidence": "engineer i",
+      "review_required": true,
+      "listing_section": "secondary",
+      "secondary_reasons": [
+        "closed"
+      ]
+    },
+    {
+      "id": "8360415",
+      "requisition_id": "M-2079",
+      "title": "Systems Engineering, New Grad 2027",
+      "location": "Mountain View, California (HQ)",
+      "employment_type": "unknown",
+      "url": "https://nuro.ai/careersitem?gh_jid=8360415",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-11-12T14:34:27-05:00",
+      "employer_updated_at": "2026-11-12T14:34:27-05:00",
+      "source": "greenhouse",
+      "source_links": [
+        "https://nuro.ai/careersitem?gh_jid=8360415"
+      ],
+      "employer": "Nuro",
+      "employer_id": "nuro",
+      "first_seen_at": "2026-11-20T08:12:42+00:00",
+      "tracker_published_at": "2026-11-20T08:12:42+00:00",
+      "status": "closed",
+      "eligibility": "2027 mentioned — review requirements",
+      "employment": "full-time unverified — review",
+      "evidence": "systems engineering, new grad 2027",
       "review_required": true,
       "listing_section": "secondary",
       "secondary_reasons": [
@@ -4305,8 +4331,8 @@
       "id": "adobe-inc",
       "name": "Adobe Inc.",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "adobe.wd5.myworkdayjobs.com",
@@ -4318,7 +4344,7 @@
         "provenance": "https://adobe.wd5.myworkdayjobs.com/external_experienced",
         "scope": "2027 keyword search on this board."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "advanced-micro-devices",
@@ -4567,8 +4593,8 @@
       "id": "analog-devices",
       "name": "Analog Devices",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "analogdevices.wd1.myworkdayjobs.com",
@@ -4580,7 +4606,7 @@
         "provenance": "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Associate-Machine-Learning-Engineer_R266607-1",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "anduril",
@@ -4674,8 +4700,8 @@
       "id": "applied-materials",
       "name": "Applied Materials",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "amat.wd1.myworkdayjobs.com",
@@ -4687,7 +4713,7 @@
         "provenance": "https://amat.wd1.myworkdayjobs.com/External",
         "scope": "2027 keyword search on this board."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "applovin",
@@ -4954,8 +4980,8 @@
       "id": "boeing",
       "name": "Boeing",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "boeing.wd1.myworkdayjobs.com",
@@ -4967,7 +4993,7 @@
         "provenance": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026520254",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "booking-holdings",
@@ -5308,8 +5334,8 @@
       "id": "ciena",
       "name": "Ciena",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "ciena.wd5.myworkdayjobs.com",
@@ -5321,7 +5347,7 @@
         "provenance": "https://ciena.wd5.myworkdayjobs.com/careers/job/Atlanta/WaveLogic-Software-Developer---New-Grad_R031608",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "cigna",
@@ -6469,8 +6495,8 @@
       "id": "general-motors",
       "name": "General Motors",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "generalmotors.wd5.myworkdayjobs.com",
@@ -6482,7 +6508,7 @@
         "provenance": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "genuine-parts-company",
@@ -6912,8 +6938,8 @@
       "id": "iqvia",
       "name": "IQVIA",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "iqvia.wd1.myworkdayjobs.com",
@@ -6925,7 +6951,7 @@
         "provenance": "https://iqvia.wd1.myworkdayjobs.com/iqvia/job/Atlanta-GA/MedTech-Field-Service-Software-Tech-Entry-level---Southeast-US_R1569834",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "iron-mountain",
@@ -7160,8 +7186,8 @@
       "id": "leidos",
       "name": "Leidos",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "leidos.wd5.myworkdayjobs.com",
@@ -7173,7 +7199,7 @@
         "provenance": "https://leidos.wd5.myworkdayjobs.com/external/job/Bethesda-MD/Jr-Software-Engineer_R-00175979",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "lennar",
@@ -9720,5 +9746,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2026-12-04T10:09:45+00:00"
+  "snapshot_at": "2026-12-04T19:03:39+00:00"
 }

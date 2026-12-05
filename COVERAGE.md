@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2026-12-05T09:50:25+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2026-12-05T18:29:34+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|
@@ -9,7 +9,7 @@ Snapshot: 2026-12-05T09:50:25+00:00. Planned employers are not monitored. Curren
 | Abbott Laboratories | planned | not checked | True |
 | AbbVie | planned | not checked | True |
 | Accenture | planned | not checked | True |
-| Adobe Inc. | monitored | healthy | False |
+| Adobe Inc. | monitored | failed | True |
 | Advanced Micro Devices | planned | not checked | True |
 | AES Corporation | planned | not checked | True |
 | Aflac | planned | not checked | True |
@@ -37,7 +37,7 @@ Snapshot: 2026-12-05T09:50:25+00:00. Planned employers are not monitored. Curren
 | Ametek | planned | not checked | True |
 | Amgen | planned | not checked | True |
 | Amphenol | planned | not checked | True |
-| Analog Devices | monitored | failed | True |
+| Analog Devices | monitored | healthy | False |
 | Anduril | monitored | healthy | False |
 | Anthropic | monitored | healthy | False |
 | Aon plc | planned | not checked | True |
@@ -76,7 +76,7 @@ Snapshot: 2026-12-05T09:50:25+00:00. Planned employers are not monitored. Curren
 | Block, Inc. | planned | not checked | True |
 | Bloom Energy | planned | not checked | True |
 | BNY Mellon | planned | not checked | True |
-| Boeing | monitored | failed | True |
+| Boeing | monitored | healthy | False |
 | Booking Holdings | planned | not checked | True |
 | Boston Scientific | planned | not checked | True |
 | Bristol Myers Squibb | planned | not checked | True |
@@ -112,7 +112,7 @@ Snapshot: 2026-12-05T09:50:25+00:00. Planned employers are not monitored. Curren
 | Chipotle Mexican Grill | planned | not checked | True |
 | Chubb Limited | planned | not checked | True |
 | Church & Dwight | planned | not checked | True |
-| Ciena | monitored | healthy | False |
+| Ciena | monitored | failed | True |
 | Cigna | planned | not checked | True |
 | Cincinnati Financial | planned | not checked | True |
 | Cintas | planned | not checked | True |
@@ -235,7 +235,7 @@ Snapshot: 2026-12-05T09:50:25+00:00. Planned employers are not monitored. Curren
 | Generac | planned | not checked | True |
 | General Dynamics | planned | not checked | True |
 | General Mills | planned | not checked | True |
-| General Motors | monitored | healthy | False |
+| General Motors | monitored | failed | True |
 | Genuine Parts Company | planned | not checked | True |
 | Gilead Sciences | planned | not checked | True |
 | Global Payments | planned | not checked | True |
@@ -426,7 +426,7 @@ Snapshot: 2026-12-05T09:50:25+00:00. Planned employers are not monitored. Curren
 | Regions Financial Corporation | planned | not checked | True |
 | Replit | monitored | healthy | False |
 | Republic Services | planned | not checked | True |
-| ResMed | monitored | healthy | False |
+| ResMed | monitored | failed | True |
 | Revvity | planned | not checked | True |
 | Robinhood | monitored | healthy | False |
 | Robinhood Markets | planned | not checked | True |

@@ -159,33 +159,6 @@
       "secondary_reasons": []
     },
     {
-      "id": "8949388002",
-      "requisition_id": "R9323",
-      "title": "Software Engineer I, Commerce",
-      "location": "Seattle, WA",
-      "employment_type": "unknown",
-      "url": "https://job-boards.greenhouse.io/twitch/jobs/8949388002",
-      "employer_posted_at": null,
-      "employer_published_at": "2026-11-17T19:30:12-05:00",
-      "employer_updated_at": "2026-11-17T19:30:12-05:00",
-      "source": "greenhouse",
-      "source_links": [
-        "https://job-boards.greenhouse.io/twitch/jobs/8934067002",
-        "https://job-boards.greenhouse.io/twitch/jobs/8949388002"
-      ],
-      "employer": "Twitch",
-      "employer_id": "twitch",
-      "first_seen_at": "2026-11-20T08:12:42+00:00",
-      "tracker_published_at": "2026-11-20T08:12:42+00:00",
-      "status": "open",
-      "eligibility": "general entry-level — review 2027 eligibility",
-      "employment": "full-time unverified — review",
-      "evidence": "engineer i",
-      "review_required": true,
-      "listing_section": "general_early_career",
-      "secondary_reasons": []
-    },
-    {
       "id": "8384186",
       "requisition_id": "48577",
       "title": "[2027] Data Scientist - PhD Early Career - Safety",
@@ -214,6 +187,33 @@
       ]
     },
     {
+      "id": "8934067002",
+      "requisition_id": "R9323",
+      "title": "Software Engineer I, Commerce",
+      "location": "San Francisco, CA",
+      "employment_type": "unknown",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8934067002",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-11-11T13:39:50-05:00",
+      "employer_updated_at": "2026-11-11T13:39:50-05:00",
+      "source": "greenhouse",
+      "source_links": [
+        "https://job-boards.greenhouse.io/twitch/jobs/8934067002",
+        "https://job-boards.greenhouse.io/twitch/jobs/8949388002"
+      ],
+      "employer": "Twitch",
+      "employer_id": "twitch",
+      "first_seen_at": "2026-11-20T08:12:42+00:00",
+      "tracker_published_at": "2026-11-20T08:12:42+00:00",
+      "status": "open",
+      "eligibility": "general entry-level — review 2027 eligibility",
+      "employment": "full-time unverified — review",
+      "evidence": "engineer i",
+      "review_required": true,
+      "listing_section": "general_early_career",
+      "secondary_reasons": []
+    },
+    {
       "id": "5270839007",
       "requisition_id": "16741",
       "title": "2027 New Grad Information Security Engineer",
@@ -240,15 +240,15 @@
       "secondary_reasons": []
     },
     {
-      "id": "8929545002",
+      "id": "8931345002",
       "requisition_id": "R9319",
       "title": "Software Dev Engineer I - Security Platform",
-      "location": "San Francisco, CA",
+      "location": "Irvine, CA",
       "employment_type": "unknown",
-      "url": "https://job-boards.greenhouse.io/twitch/jobs/8929545002",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8931345002",
       "employer_posted_at": null,
-      "employer_published_at": "2026-11-04T18:49:55-05:00",
-      "employer_updated_at": "2026-11-04T18:49:55-05:00",
+      "employer_published_at": "2026-11-04T18:50:00-05:00",
+      "employer_updated_at": "2026-11-04T18:50:00-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://job-boards.greenhouse.io/twitch/jobs/8929545002",
@@ -4980,8 +4980,8 @@
       "id": "boeing",
       "name": "Boeing",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "boeing.wd1.myworkdayjobs.com",
@@ -4993,7 +4993,7 @@
         "provenance": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026520254",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "booking-holdings",
@@ -6938,8 +6938,8 @@
       "id": "iqvia",
       "name": "IQVIA",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "iqvia.wd1.myworkdayjobs.com",
@@ -6951,7 +6951,7 @@
         "provenance": "https://iqvia.wd1.myworkdayjobs.com/iqvia/job/Atlanta-GA/MedTech-Field-Service-Software-Tech-Entry-level---Southeast-US_R1569834",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "iron-mountain",
@@ -9298,8 +9298,8 @@
       "id": "visa-inc",
       "name": "Visa Inc.",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "visa.wd5.myworkdayjobs.com",
@@ -9313,7 +9313,7 @@
         "provenance": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers",
         "scope": "Configured keyword searches on this board; other boards and untagged postings may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "vistra-corp",
@@ -9746,5 +9746,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2026-12-06T17:01:07+00:00"
+  "snapshot_at": "2026-12-06T23:15:18+00:00"
 }

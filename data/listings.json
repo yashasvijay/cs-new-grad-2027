@@ -159,6 +159,33 @@
       "secondary_reasons": []
     },
     {
+      "id": "8949388002",
+      "requisition_id": "R9323",
+      "title": "Software Engineer I, Commerce",
+      "location": "Seattle, WA",
+      "employment_type": "unknown",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8949388002",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-11-17T19:30:12-05:00",
+      "employer_updated_at": "2026-11-17T19:30:12-05:00",
+      "source": "greenhouse",
+      "source_links": [
+        "https://job-boards.greenhouse.io/twitch/jobs/8934067002",
+        "https://job-boards.greenhouse.io/twitch/jobs/8949388002"
+      ],
+      "employer": "Twitch",
+      "employer_id": "twitch",
+      "first_seen_at": "2026-11-20T08:12:42+00:00",
+      "tracker_published_at": "2026-11-20T08:12:42+00:00",
+      "status": "open",
+      "eligibility": "general entry-level — review 2027 eligibility",
+      "employment": "full-time unverified — review",
+      "evidence": "engineer i",
+      "review_required": true,
+      "listing_section": "general_early_career",
+      "secondary_reasons": []
+    },
+    {
       "id": "8384186",
       "requisition_id": "48577",
       "title": "[2027] Data Scientist - PhD Early Career - Safety",
@@ -187,33 +214,6 @@
       ]
     },
     {
-      "id": "8934067002",
-      "requisition_id": "R9323",
-      "title": "Software Engineer I, Commerce",
-      "location": "San Francisco, CA",
-      "employment_type": "unknown",
-      "url": "https://job-boards.greenhouse.io/twitch/jobs/8934067002",
-      "employer_posted_at": null,
-      "employer_published_at": "2026-11-11T13:39:50-05:00",
-      "employer_updated_at": "2026-11-11T13:39:50-05:00",
-      "source": "greenhouse",
-      "source_links": [
-        "https://job-boards.greenhouse.io/twitch/jobs/8934067002",
-        "https://job-boards.greenhouse.io/twitch/jobs/8949388002"
-      ],
-      "employer": "Twitch",
-      "employer_id": "twitch",
-      "first_seen_at": "2026-11-20T08:12:42+00:00",
-      "tracker_published_at": "2026-11-20T08:12:42+00:00",
-      "status": "open",
-      "eligibility": "general entry-level — review 2027 eligibility",
-      "employment": "full-time unverified — review",
-      "evidence": "engineer i",
-      "review_required": true,
-      "listing_section": "general_early_career",
-      "secondary_reasons": []
-    },
-    {
       "id": "5270839007",
       "requisition_id": "16741",
       "title": "2027 New Grad Information Security Engineer",
@@ -240,15 +240,15 @@
       "secondary_reasons": []
     },
     {
-      "id": "8931345002",
+      "id": "8929545002",
       "requisition_id": "R9319",
       "title": "Software Dev Engineer I - Security Platform",
-      "location": "Irvine, CA",
+      "location": "San Francisco, CA",
       "employment_type": "unknown",
-      "url": "https://job-boards.greenhouse.io/twitch/jobs/8931345002",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8929545002",
       "employer_posted_at": null,
-      "employer_published_at": "2026-11-04T18:50:00-05:00",
-      "employer_updated_at": "2026-11-04T18:50:00-05:00",
+      "employer_published_at": "2026-11-04T18:49:55-05:00",
+      "employer_updated_at": "2026-11-04T18:49:55-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://job-boards.greenhouse.io/twitch/jobs/8929545002",
@@ -4593,8 +4593,8 @@
       "id": "analog-devices",
       "name": "Analog Devices",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "analogdevices.wd1.myworkdayjobs.com",
@@ -4606,7 +4606,7 @@
         "provenance": "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Associate-Machine-Learning-Engineer_R266607-1",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "anduril",
@@ -5334,8 +5334,8 @@
       "id": "ciena",
       "name": "Ciena",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "ciena.wd5.myworkdayjobs.com",
@@ -5347,7 +5347,7 @@
         "provenance": "https://ciena.wd5.myworkdayjobs.com/careers/job/Atlanta/WaveLogic-Software-Developer---New-Grad_R031608",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "cigna",
@@ -6495,8 +6495,8 @@
       "id": "general-motors",
       "name": "General Motors",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "generalmotors.wd5.myworkdayjobs.com",
@@ -6508,7 +6508,7 @@
         "provenance": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "genuine-parts-company",
@@ -7186,8 +7186,8 @@
       "id": "leidos",
       "name": "Leidos",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "leidos.wd5.myworkdayjobs.com",
@@ -7199,7 +7199,7 @@
         "provenance": "https://leidos.wd5.myworkdayjobs.com/external/job/Bethesda-MD/Jr-Software-Engineer_R-00175979",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "lennar",
@@ -7367,8 +7367,8 @@
       "id": "mastercard",
       "name": "Mastercard",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "mastercard.wd1.myworkdayjobs.com",
@@ -7380,7 +7380,7 @@
         "provenance": "https://mastercard.wd1.myworkdayjobs.com/Campus",
         "scope": "Configured keyword searches on this board; other boards and untagged postings may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "mccormick-company",
@@ -9746,5 +9746,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2026-12-05T18:29:34+00:00"
+  "snapshot_at": "2026-12-06T00:29:09+00:00"
 }

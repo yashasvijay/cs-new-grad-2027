@@ -4605,8 +4605,8 @@
       "id": "analog-devices",
       "name": "Analog Devices",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "analogdevices.wd1.myworkdayjobs.com",
@@ -4618,7 +4618,7 @@
         "provenance": "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Associate-Machine-Learning-Engineer_R266607-1",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "anduril",
@@ -5346,8 +5346,8 @@
       "id": "ciena",
       "name": "Ciena",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "ciena.wd5.myworkdayjobs.com",
@@ -5359,7 +5359,7 @@
         "provenance": "https://ciena.wd5.myworkdayjobs.com/careers/job/Atlanta/WaveLogic-Software-Developer---New-Grad_R031608",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "cigna",
@@ -7379,8 +7379,8 @@
       "id": "mastercard",
       "name": "Mastercard",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "mastercard.wd1.myworkdayjobs.com",
@@ -7392,7 +7392,7 @@
         "provenance": "https://mastercard.wd1.myworkdayjobs.com/Campus",
         "scope": "Configured keyword searches on this board; other boards and untagged postings may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "mccormick-company",
@@ -8386,8 +8386,8 @@
       "id": "resmed",
       "name": "ResMed",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "resmed.wd3.myworkdayjobs.com",
@@ -8399,7 +8399,7 @@
         "provenance": "https://resmed.wd3.myworkdayjobs.com/resmed_external_careers/job/San-Diego-CA-United-States/Associate-Software-Engineer_JR_053889-1",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "revvity",
@@ -9758,5 +9758,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2026-12-10T04:41:11+00:00"
+  "snapshot_at": "2026-12-10T20:17:03+00:00"
 }

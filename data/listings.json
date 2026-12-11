@@ -1,6 +1,87 @@
 {
   "jobs": [
     {
+      "id": "6186933a-249f-4700-a690-ebc621a24baf",
+      "requisition_id": null,
+      "title": "Software Engineer, Product (New Grad)",
+      "location": "San Francisco",
+      "employment_type": "FullTime",
+      "url": "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-12-11T01:17:41.794+00:00",
+      "employer_updated_at": null,
+      "source": "ashby",
+      "source_links": [
+        "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf"
+      ],
+      "employer": "Netic",
+      "employer_id": "netic",
+      "first_seen_at": "2026-12-11T10:24:06+00:00",
+      "tracker_published_at": "2026-12-11T10:24:06+00:00",
+      "status": "open",
+      "eligibility": "general entry-level — review 2027 eligibility",
+      "employment": "full-time",
+      "evidence": "new grad",
+      "review_required": true,
+      "listing_section": "general_early_career",
+      "secondary_reasons": []
+    },
+    {
+      "id": "8379556",
+      "requisition_id": "50504",
+      "title": "[2027] Data Scientist - PhD Early Career - Economy",
+      "location": "San Mateo, CA, United States",
+      "employment_type": "unknown",
+      "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-12-10T19:58:22-05:00",
+      "employer_updated_at": "2026-12-10T19:58:22-05:00",
+      "source": "greenhouse",
+      "source_links": [
+        "https://careers.roblox.com/jobs/8379556?gh_jid=8379556"
+      ],
+      "employer": "Roblox",
+      "employer_id": "roblox",
+      "first_seen_at": "2026-12-11T10:24:06+00:00",
+      "tracker_published_at": "2026-12-11T10:24:06+00:00",
+      "status": "open",
+      "eligibility": "2027 mentioned — review requirements",
+      "employment": "full-time",
+      "evidence": "[2027] data scientist - phd early career - economy",
+      "review_required": true,
+      "listing_section": "secondary",
+      "secondary_reasons": [
+        "phd_only"
+      ]
+    },
+    {
+      "id": "af71bf44182810020771f340f7580000",
+      "requisition_id": "R10256499",
+      "title": "2027 Associate/Software Engineer Pathways Linthicum MD",
+      "location": "United States-Maryland-Linthicum",
+      "employment_type": "Full time",
+      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Engineer-Pathways-Dulles-VA_R10256499",
+      "source": "workday",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-12-09",
+      "employer_updated_at": null,
+      "source_links": [
+        "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Engineer-Pathways-Dulles-VA_R10256499",
+        "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/XMLNAME-2027-Associate-Software-Engineer-Pathways-Dulles-VA_R10256499"
+      ],
+      "employer": "Northrop Grumman",
+      "employer_id": "northrop-grumman",
+      "first_seen_at": "2026-10-16T21:55:09+00:00",
+      "tracker_published_at": "2026-10-16T21:55:09+00:00",
+      "status": "open",
+      "eligibility": "general entry-level — review 2027 eligibility",
+      "employment": "full-time",
+      "evidence": "entry level",
+      "review_required": true,
+      "listing_section": "general_early_career",
+      "secondary_reasons": []
+    },
+    {
       "id": "8971865002",
       "requisition_id": "R9352",
       "title": "Software Engineer I, Ads",
@@ -1013,7 +1094,7 @@
       "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221555007",
       "employer_posted_at": null,
       "employer_published_at": "2026-08-25T14:33:07-04:00",
-      "employer_updated_at": "2026-12-08T16:39:32-05:00",
+      "employer_updated_at": "2026-12-10T17:54:07-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221555007"
@@ -1039,7 +1120,7 @@
       "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221572007",
       "employer_posted_at": null,
       "employer_published_at": "2026-08-25T14:31:43-04:00",
-      "employer_updated_at": "2026-12-08T16:39:32-05:00",
+      "employer_updated_at": "2026-12-10T17:54:07-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221572007"
@@ -1589,7 +1670,7 @@
       "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5092069007",
       "employer_posted_at": null,
       "employer_published_at": "2026-03-27T14:34:33-04:00",
-      "employer_updated_at": "2026-12-08T16:39:32-05:00",
+      "employer_updated_at": "2026-12-10T17:54:07-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5092069007"
@@ -2330,35 +2411,6 @@
       "employer_id": "northrop-grumman",
       "first_seen_at": "2026-11-23T07:56:39+00:00",
       "tracker_published_at": "2026-11-23T07:56:39+00:00",
-      "status": "closed",
-      "eligibility": "general entry-level — review 2027 eligibility",
-      "employment": "full-time",
-      "evidence": "entry level",
-      "review_required": true,
-      "listing_section": "secondary",
-      "secondary_reasons": [
-        "closed"
-      ]
-    },
-    {
-      "id": "af71bf44182810020771f340f7580000",
-      "requisition_id": "R10256499",
-      "title": "2027 Associate/Software Engineer Pathways Linthicum MD",
-      "location": "United States-Maryland-Linthicum",
-      "employment_type": "Full time",
-      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Engineer-Pathways-Dulles-VA_R10256499",
-      "source": "workday",
-      "employer_posted_at": null,
-      "employer_published_at": "2026-11-23",
-      "employer_updated_at": null,
-      "source_links": [
-        "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Engineer-Pathways-Dulles-VA_R10256499",
-        "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/XMLNAME-2027-Associate-Software-Engineer-Pathways-Dulles-VA_R10256499"
-      ],
-      "employer": "Northrop Grumman",
-      "employer_id": "northrop-grumman",
-      "first_seen_at": "2026-10-16T21:55:09+00:00",
-      "tracker_published_at": "2026-10-16T21:55:09+00:00",
       "status": "closed",
       "eligibility": "general entry-level — review 2027 eligibility",
       "employment": "full-time",
@@ -5346,8 +5398,8 @@
       "id": "ciena",
       "name": "Ciena",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "ciena.wd5.myworkdayjobs.com",
@@ -5359,7 +5411,7 @@
         "provenance": "https://ciena.wd5.myworkdayjobs.com/careers/job/Atlanta/WaveLogic-Software-Developer---New-Grad_R031608",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "cigna",
@@ -7772,8 +7824,8 @@
       "id": "northrop-grumman",
       "name": "Northrop Grumman",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "ngc.wd1.myworkdayjobs.com",
@@ -7785,7 +7837,7 @@
         "provenance": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Alabama-Huntsville/Associate-Software-Engineer---Software-Engineer_R10249088",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "norwegian-cruise-line-holdings",
@@ -8386,8 +8438,8 @@
       "id": "resmed",
       "name": "ResMed",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "resmed.wd3.myworkdayjobs.com",
@@ -8399,7 +8451,7 @@
         "provenance": "https://resmed.wd3.myworkdayjobs.com/resmed_external_careers/job/San-Diego-CA-United-States/Associate-Software-Engineer_JR_053889-1",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "revvity",
@@ -9758,5 +9810,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2026-12-10T20:17:03+00:00"
+  "snapshot_at": "2026-12-11T10:24:06+00:00"
 }

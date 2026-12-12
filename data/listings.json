@@ -194,7 +194,7 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303550007?gh_jid=5303550007",
       "employer_posted_at": null,
       "employer_published_at": "2026-11-20T11:42:31-05:00",
-      "employer_updated_at": "2026-12-03T13:44:45-05:00",
+      "employer_updated_at": "2026-12-11T17:32:28-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://boards.greenhouse.io/andurilindustries/jobs/5303479007?gh_jid=5303479007",
@@ -277,7 +277,7 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5270839007?gh_jid=5270839007",
       "employer_posted_at": null,
       "employer_published_at": "2026-11-10T15:51:37-05:00",
-      "employer_updated_at": "2026-12-03T13:44:45-05:00",
+      "employer_updated_at": "2026-12-11T17:32:28-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://boards.greenhouse.io/andurilindustries/jobs/5270839007?gh_jid=5270839007"
@@ -461,7 +461,7 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5262340007?gh_jid=5262340007",
       "employer_posted_at": null,
       "employer_published_at": "2026-10-09T12:28:14-04:00",
-      "employer_updated_at": "2026-12-03T13:44:45-05:00",
+      "employer_updated_at": "2026-12-11T17:32:28-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://boards.greenhouse.io/andurilindustries/jobs/5262340007?gh_jid=5262340007"
@@ -833,7 +833,7 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5246141007?gh_jid=5246141007",
       "employer_posted_at": null,
       "employer_published_at": "2026-09-22T14:27:15-04:00",
-      "employer_updated_at": "2026-12-03T13:44:45-05:00",
+      "employer_updated_at": "2026-12-11T17:32:28-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://boards.greenhouse.io/andurilindustries/jobs/5246141007?gh_jid=5246141007"
@@ -989,7 +989,7 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007",
       "employer_posted_at": null,
       "employer_published_at": "2026-09-02T15:33:53-04:00",
-      "employer_updated_at": "2026-12-03T13:44:45-05:00",
+      "employer_updated_at": "2026-12-11T17:32:28-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://boards.greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007"
@@ -1185,32 +1185,6 @@
       "eligibility": "2027 mentioned — review requirements",
       "employment": "full-time unverified — review",
       "evidence": "software engineer (new grad summer 2027)",
-      "review_required": true,
-      "listing_section": "new_grad_2027",
-      "secondary_reasons": []
-    },
-    {
-      "id": "250080bd-10a8-4e5f-82b8-506029292d19",
-      "requisition_id": null,
-      "title": "Software Integration Engineer - New Grad (2027)",
-      "location": "Sunnyvale",
-      "employment_type": "FullTime",
-      "url": "https://jobs.ashbyhq.com/applied/250080bd-10a8-4e5f-82b8-506029292d19",
-      "employer_posted_at": null,
-      "employer_published_at": "2026-08-14T21:59:07.522+00:00",
-      "employer_updated_at": null,
-      "source": "ashby",
-      "source_links": [
-        "https://jobs.ashbyhq.com/applied/250080bd-10a8-4e5f-82b8-506029292d19"
-      ],
-      "employer": "Applied Intuition",
-      "employer_id": "applied-intuition",
-      "first_seen_at": "2026-10-05T17:48:27+00:00",
-      "tracker_published_at": "2026-10-05T17:48:27+00:00",
-      "status": "open",
-      "eligibility": "2027 mentioned — review requirements",
-      "employment": "full-time",
-      "evidence": "software integration engineer - new grad (2027)",
       "review_required": true,
       "listing_section": "new_grad_2027",
       "secondary_reasons": []
@@ -1618,7 +1592,7 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5162263007?gh_jid=5162263007",
       "employer_posted_at": null,
       "employer_published_at": "2026-06-11T12:31:23-04:00",
-      "employer_updated_at": "2026-12-03T13:44:45-05:00",
+      "employer_updated_at": "2026-12-11T17:32:28-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://boards.greenhouse.io/andurilindustries/jobs/5162263007?gh_jid=5162263007"
@@ -2182,32 +2156,6 @@
       "secondary_reasons": []
     },
     {
-      "id": "f7ad9ffb-03dc-4fb2-9a92-e5f04a85ba08",
-      "requisition_id": null,
-      "title": "Software Engineer (2027 start dates, in person)",
-      "location": "Westfield, IN",
-      "employment_type": "Full-time",
-      "url": "https://jobs.lever.co/sep/f7ad9ffb-03dc-4fb2-9a92-e5f04a85ba08",
-      "employer_posted_at": null,
-      "employer_published_at": null,
-      "employer_updated_at": null,
-      "source": "lever",
-      "source_links": [
-        "https://jobs.lever.co/sep/f7ad9ffb-03dc-4fb2-9a92-e5f04a85ba08"
-      ],
-      "employer": "SEP",
-      "employer_id": "sep",
-      "first_seen_at": "2026-10-05T19:51:59+00:00",
-      "tracker_published_at": "2026-10-05T19:51:59+00:00",
-      "status": "open",
-      "eligibility": "general entry-level — review 2027 eligibility",
-      "employment": "full-time",
-      "evidence": "early career",
-      "review_required": true,
-      "listing_section": "general_early_career",
-      "secondary_reasons": []
-    },
-    {
       "id": "83ebcac1705110015423706503970000",
       "requisition_id": "R10260171",
       "title": "2027 Associate Software Engineer - Pathways - Boulder CO",
@@ -2361,6 +2309,34 @@
       "secondary_reasons": [
         "verification_pending",
         "phd_only"
+      ]
+    },
+    {
+      "id": "f7ad9ffb-03dc-4fb2-9a92-e5f04a85ba08",
+      "requisition_id": null,
+      "title": "Software Engineer (2027 start dates, in person)",
+      "location": "Westfield, IN",
+      "employment_type": "Full-time",
+      "url": "https://jobs.lever.co/sep/f7ad9ffb-03dc-4fb2-9a92-e5f04a85ba08",
+      "employer_posted_at": null,
+      "employer_published_at": null,
+      "employer_updated_at": null,
+      "source": "lever",
+      "source_links": [
+        "https://jobs.lever.co/sep/f7ad9ffb-03dc-4fb2-9a92-e5f04a85ba08"
+      ],
+      "employer": "SEP",
+      "employer_id": "sep",
+      "first_seen_at": "2026-10-05T19:51:59+00:00",
+      "tracker_published_at": "2026-10-05T19:51:59+00:00",
+      "status": "missing — verification pending",
+      "eligibility": "general entry-level — review 2027 eligibility",
+      "employment": "full-time",
+      "evidence": "early career",
+      "review_required": true,
+      "listing_section": "secondary",
+      "secondary_reasons": [
+        "verification_pending"
       ]
     },
     {
@@ -4060,6 +4036,37 @@
       ]
     },
     {
+      "id": "250080bd-10a8-4e5f-82b8-506029292d19",
+      "requisition_id": null,
+      "title": "Software Integration Engineer - New Grad (2027)",
+      "location": "Sunnyvale",
+      "employment_type": "FullTime",
+      "url": "https://jobs.ashbyhq.com/applied/250080bd-10a8-4e5f-82b8-506029292d19",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-08-14T21:59:07.522+00:00",
+      "employer_updated_at": null,
+      "source": "ashby",
+      "source_links": [
+        "https://jobs.ashbyhq.com/applied/250080bd-10a8-4e5f-82b8-506029292d19"
+      ],
+      "employer": "Applied Intuition",
+      "employer_id": "applied-intuition",
+      "first_seen_at": "2026-10-05T17:48:27+00:00",
+      "tracker_published_at": "2026-10-05T17:48:27+00:00",
+      "status": "closed",
+      "link_closed": true,
+      "link_review_required": false,
+      "closure_reason": "Posting link returns HTTP 404",
+      "eligibility": "2027 mentioned — review requirements",
+      "employment": "full-time",
+      "evidence": "software integration engineer - new grad (2027)",
+      "review_required": true,
+      "listing_section": "secondary",
+      "secondary_reasons": [
+        "closed"
+      ]
+    },
+    {
       "id": "8095181",
       "requisition_id": "2067",
       "title": "Software Engineer I- User Systems",
@@ -4657,8 +4664,8 @@
       "id": "analog-devices",
       "name": "Analog Devices",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "analogdevices.wd1.myworkdayjobs.com",
@@ -4670,7 +4677,7 @@
         "provenance": "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Associate-Machine-Learning-Engineer_R266607-1",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "anduril",
@@ -6559,8 +6566,8 @@
       "id": "general-motors",
       "name": "General Motors",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "generalmotors.wd5.myworkdayjobs.com",
@@ -6572,7 +6579,7 @@
         "provenance": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "genuine-parts-company",
@@ -7250,8 +7257,8 @@
       "id": "leidos",
       "name": "Leidos",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "leidos.wd5.myworkdayjobs.com",
@@ -7263,7 +7270,7 @@
         "provenance": "https://leidos.wd5.myworkdayjobs.com/external/job/Bethesda-MD/Jr-Software-Engineer_R-00175979",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "lennar",
@@ -7431,8 +7438,8 @@
       "id": "mastercard",
       "name": "Mastercard",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "mastercard.wd1.myworkdayjobs.com",
@@ -7444,7 +7451,7 @@
         "provenance": "https://mastercard.wd1.myworkdayjobs.com/Campus",
         "scope": "Configured keyword searches on this board; other boards and untagged postings may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "mccormick-company",
@@ -7824,8 +7831,8 @@
       "id": "northrop-grumman",
       "name": "Northrop Grumman",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "ngc.wd1.myworkdayjobs.com",
@@ -7837,7 +7844,7 @@
         "provenance": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Alabama-Huntsville/Associate-Software-Engineer---Software-Engineer_R10249088",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "norwegian-cruise-line-holdings",
@@ -9810,5 +9817,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2026-12-11T10:24:06+00:00"
+  "snapshot_at": "2026-12-12T03:36:06+00:00"
 }

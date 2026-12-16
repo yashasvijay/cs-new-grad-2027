@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2026-12-16T03:50:57+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2026-12-16T14:57:39+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|
@@ -37,7 +37,7 @@ Snapshot: 2026-12-16T03:50:57+00:00. Planned employers are not monitored. Curren
 | Ametek | planned | not checked | True |
 | Amgen | planned | not checked | True |
 | Amphenol | planned | not checked | True |
-| Analog Devices | monitored | healthy | False |
+| Analog Devices | monitored | failed | True |
 | Anduril | monitored | healthy | False |
 | Anthropic | monitored | healthy | False |
 | Aon plc | planned | not checked | True |
@@ -46,7 +46,7 @@ Snapshot: 2026-12-16T03:50:57+00:00. Planned employers are not monitored. Curren
 | Appian | monitored | healthy | False |
 | Apple Inc. | planned | not checked | True |
 | Applied Intuition | monitored | healthy | False |
-| Applied Materials | monitored | healthy | False |
+| Applied Materials | monitored | failed | True |
 | AppLovin | planned | not checked | True |
 | Aptiv | planned | not checked | True |
 | Arch Capital Group | planned | not checked | True |
@@ -281,7 +281,7 @@ Snapshot: 2026-12-16T03:50:57+00:00. Planned employers are not monitored. Curren
 | Intuitive Surgical | planned | not checked | True |
 | Invesco | planned | not checked | True |
 | Invitation Homes | planned | not checked | True |
-| IQVIA | monitored | healthy | False |
+| IQVIA | monitored | failed | True |
 | Iron Mountain | planned | not checked | True |
 | IXL Learning | monitored | healthy | False |
 | J.B. Hunt | planned | not checked | True |
@@ -426,7 +426,7 @@ Snapshot: 2026-12-16T03:50:57+00:00. Planned employers are not monitored. Curren
 | Regions Financial Corporation | planned | not checked | True |
 | Replit | monitored | healthy | False |
 | Republic Services | planned | not checked | True |
-| ResMed | monitored | healthy | False |
+| ResMed | monitored | failed | True |
 | Revvity | planned | not checked | True |
 | Robinhood | monitored | healthy | False |
 | Robinhood Markets | planned | not checked | True |

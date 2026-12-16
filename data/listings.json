@@ -1,6 +1,32 @@
 {
   "jobs": [
     {
+      "id": "cf34f80e-fe5c-454d-bc9a-4c59993ffda0",
+      "requisition_id": null,
+      "title": "Software Engineer New Grad, Machine Learning Platform - Quora (Remote)",
+      "location": "Remote - Multiple Locations; United States; Canada",
+      "employment_type": "FullTime",
+      "url": "https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-12-16T18:13:24.820+00:00",
+      "employer_updated_at": null,
+      "source": "ashby",
+      "source_links": [
+        "https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0"
+      ],
+      "employer": "Quora",
+      "employer_id": "quora",
+      "first_seen_at": "2026-10-05T17:48:27+00:00",
+      "tracker_published_at": "2026-10-05T17:48:27+00:00",
+      "status": "open",
+      "eligibility": "2027 mentioned — review requirements",
+      "employment": "full-time",
+      "evidence": "2027 graduate",
+      "review_required": true,
+      "listing_section": "new_grad_2027",
+      "secondary_reasons": []
+    },
+    {
       "id": "8435831",
       "requisition_id": "51861",
       "title": "[2027] Engine Software Engineer, Early Career",
@@ -220,7 +246,7 @@
       "url": "https://job-boards.greenhouse.io/twitch/jobs/8971865002",
       "employer_posted_at": null,
       "employer_published_at": "2026-12-04T13:45:32-05:00",
-      "employer_updated_at": "2026-12-04T13:45:32-05:00",
+      "employer_updated_at": "2026-12-16T14:44:37-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://job-boards.greenhouse.io/twitch/jobs/8971865002"
@@ -380,7 +406,7 @@
       "url": "https://job-boards.greenhouse.io/twitch/jobs/8934067002",
       "employer_posted_at": null,
       "employer_published_at": "2026-11-11T13:39:50-05:00",
-      "employer_updated_at": "2026-11-11T13:39:50-05:00",
+      "employer_updated_at": "2026-12-16T14:44:37-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://job-boards.greenhouse.io/twitch/jobs/8934067002",
@@ -433,7 +459,7 @@
       "url": "https://job-boards.greenhouse.io/twitch/jobs/8931345002",
       "employer_posted_at": null,
       "employer_published_at": "2026-11-04T18:50:00-05:00",
-      "employer_updated_at": "2026-11-04T18:50:00-05:00",
+      "employer_updated_at": "2026-12-16T14:44:37-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://job-boards.greenhouse.io/twitch/jobs/8929545002",
@@ -487,7 +513,7 @@
       "url": "https://job-boards.greenhouse.io/twitch/jobs/8917377002",
       "employer_posted_at": null,
       "employer_published_at": "2026-10-26T13:09:20-04:00",
-      "employer_updated_at": "2026-11-06T00:03:56-05:00",
+      "employer_updated_at": "2026-12-16T14:44:37-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://job-boards.greenhouse.io/twitch/jobs/8917377002"
@@ -539,7 +565,7 @@
       "url": "https://job-boards.greenhouse.io/twitch/jobs/8906750002",
       "employer_posted_at": null,
       "employer_published_at": "2026-10-21T16:56:21-04:00",
-      "employer_updated_at": "2026-11-06T00:02:59-05:00",
+      "employer_updated_at": "2026-12-16T14:44:37-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://job-boards.greenhouse.io/twitch/jobs/8906750002"
@@ -617,7 +643,7 @@
       "url": "https://job-boards.greenhouse.io/twitch/jobs/8879673002",
       "employer_posted_at": null,
       "employer_published_at": "2026-10-08T14:09:39-04:00",
-      "employer_updated_at": "2026-11-06T00:01:56-05:00",
+      "employer_updated_at": "2026-12-16T14:44:37-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://job-boards.greenhouse.io/twitch/jobs/8879673002"
@@ -796,32 +822,6 @@
       "evidence": "Manually reviewed entry-level requirements; 2027 eligibility unconfirmed",
       "review_required": true,
       "listing_section": "general_early_career",
-      "secondary_reasons": []
-    },
-    {
-      "id": "cf34f80e-fe5c-454d-bc9a-4c59993ffda0",
-      "requisition_id": null,
-      "title": "Software Engineer New Grad, Machine Learning Platform - Quora (Remote)",
-      "location": "Remote - Multiple Locations; United States; Canada",
-      "employment_type": "FullTime",
-      "url": "https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0",
-      "employer_posted_at": null,
-      "employer_published_at": "2026-09-25T22:08:04.740+00:00",
-      "employer_updated_at": null,
-      "source": "ashby",
-      "source_links": [
-        "https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0"
-      ],
-      "employer": "Quora",
-      "employer_id": "quora",
-      "first_seen_at": "2026-10-05T17:48:27+00:00",
-      "tracker_published_at": "2026-10-05T17:48:27+00:00",
-      "status": "open",
-      "eligibility": "2027 mentioned — review requirements",
-      "employment": "full-time",
-      "evidence": "2027 graduate",
-      "review_required": true,
-      "listing_section": "new_grad_2027",
       "secondary_reasons": []
     },
     {
@@ -1268,32 +1268,6 @@
       "secondary_reasons": []
     },
     {
-      "id": "8156557",
-      "requisition_id": "JR104192",
-      "title": "Information Security Engineer",
-      "location": "McLean, Virginia",
-      "employment_type": "unknown",
-      "url": "https://job-boards.greenhouse.io/appian/jobs/8156557",
-      "employer_posted_at": null,
-      "employer_published_at": "2026-08-25T11:07:10-04:00",
-      "employer_updated_at": "2026-11-13T11:45:23-05:00",
-      "source": "greenhouse",
-      "source_links": [
-        "https://job-boards.greenhouse.io/appian/jobs/8156557"
-      ],
-      "employer": "Appian",
-      "employer_id": "appian",
-      "first_seen_at": "2026-10-05T17:48:27+00:00",
-      "tracker_published_at": "2026-10-05T17:49:28+00:00",
-      "status": "open",
-      "eligibility": "general entry-level — review 2027 eligibility",
-      "employment": "full-time unverified — review",
-      "evidence": "engineer i",
-      "review_required": true,
-      "listing_section": "general_early_career",
-      "secondary_reasons": []
-    },
-    {
       "id": "7895902003",
       "requisition_id": "1102",
       "title": "Software Engineer (New Grad Summer 2027)",
@@ -1380,7 +1354,7 @@
       "url": "https://job-boards.greenhouse.io/twitch/jobs/8700578002",
       "employer_posted_at": null,
       "employer_published_at": "2026-08-14T16:13:21-04:00",
-      "employer_updated_at": "2026-09-18T17:53:43-04:00",
+      "employer_updated_at": "2026-12-16T14:44:37-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://job-boards.greenhouse.io/twitch/jobs/8700578002"
@@ -1510,7 +1484,7 @@
       "url": "https://careers.roblox.com/jobs/8072244?gh_jid=8072244",
       "employer_posted_at": null,
       "employer_published_at": "2026-08-05T12:03:38-04:00",
-      "employer_updated_at": "2026-11-04T02:45:27-05:00",
+      "employer_updated_at": "2026-12-16T14:12:10-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://careers.roblox.com/jobs/8072244?gh_jid=8072244"
@@ -1737,32 +1711,6 @@
       "evidence": "2027 early career software engineer ",
       "review_required": true,
       "listing_section": "new_grad_2027",
-      "secondary_reasons": []
-    },
-    {
-      "id": "5092069007",
-      "requisition_id": "638",
-      "title": "Software Engineer I, Full Stack (New Grad)",
-      "location": "Denver, CO; Long Beach, CA",
-      "employment_type": "unknown",
-      "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5092069007",
-      "employer_posted_at": null,
-      "employer_published_at": "2026-03-27T14:34:33-04:00",
-      "employer_updated_at": "2026-12-10T17:54:07-05:00",
-      "source": "greenhouse",
-      "source_links": [
-        "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5092069007"
-      ],
-      "employer": "True Anomaly",
-      "employer_id": "true-anomaly",
-      "first_seen_at": "2026-10-05T19:51:59+00:00",
-      "tracker_published_at": "2026-10-05T19:51:59+00:00",
-      "status": "open",
-      "eligibility": "general entry-level — review 2027 eligibility",
-      "employment": "full-time unverified — review",
-      "evidence": "engineer i",
-      "review_required": true,
-      "listing_section": "general_early_career",
       "secondary_reasons": []
     },
     {
@@ -2281,6 +2229,62 @@
       "eligibility": "general entry-level — review 2027 eligibility",
       "employment": "full-time",
       "evidence": "entry level",
+      "review_required": true,
+      "listing_section": "secondary",
+      "secondary_reasons": [
+        "verification_pending"
+      ]
+    },
+    {
+      "id": "8156557",
+      "requisition_id": "JR104192",
+      "title": "Information Security Engineer",
+      "location": "McLean, Virginia",
+      "employment_type": "unknown",
+      "url": "https://job-boards.greenhouse.io/appian/jobs/8156557",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-08-25T11:07:10-04:00",
+      "employer_updated_at": "2026-11-13T11:45:23-05:00",
+      "source": "greenhouse",
+      "source_links": [
+        "https://job-boards.greenhouse.io/appian/jobs/8156557"
+      ],
+      "employer": "Appian",
+      "employer_id": "appian",
+      "first_seen_at": "2026-10-05T17:48:27+00:00",
+      "tracker_published_at": "2026-10-05T17:49:28+00:00",
+      "status": "missing — verification pending",
+      "eligibility": "general entry-level — review 2027 eligibility",
+      "employment": "full-time unverified — review",
+      "evidence": "engineer i",
+      "review_required": true,
+      "listing_section": "secondary",
+      "secondary_reasons": [
+        "verification_pending"
+      ]
+    },
+    {
+      "id": "5092069007",
+      "requisition_id": "638",
+      "title": "Software Engineer I, Full Stack (New Grad)",
+      "location": "Denver, CO; Long Beach, CA",
+      "employment_type": "unknown",
+      "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5092069007",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-03-27T14:34:33-04:00",
+      "employer_updated_at": "2026-12-10T17:54:07-05:00",
+      "source": "greenhouse",
+      "source_links": [
+        "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5092069007"
+      ],
+      "employer": "True Anomaly",
+      "employer_id": "true-anomaly",
+      "first_seen_at": "2026-10-05T19:51:59+00:00",
+      "tracker_published_at": "2026-10-05T19:51:59+00:00",
+      "status": "missing — verification pending",
+      "eligibility": "general entry-level — review 2027 eligibility",
+      "employment": "full-time unverified — review",
+      "evidence": "engineer i",
       "review_required": true,
       "listing_section": "secondary",
       "secondary_reasons": [
@@ -4796,8 +4800,8 @@
       "id": "analog-devices",
       "name": "Analog Devices",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "analogdevices.wd1.myworkdayjobs.com",
@@ -4809,7 +4813,7 @@
         "provenance": "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Associate-Machine-Learning-Engineer_R266607-1",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "anduril",
@@ -5183,8 +5187,8 @@
       "id": "boeing",
       "name": "Boeing",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "boeing.wd1.myworkdayjobs.com",
@@ -5196,7 +5200,7 @@
         "provenance": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026520254",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "booking-holdings",
@@ -9949,5 +9953,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2026-12-16T14:57:39+00:00"
+  "snapshot_at": "2026-12-16T22:34:00+00:00"
 }

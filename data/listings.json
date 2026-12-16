@@ -1,6 +1,110 @@
 {
   "jobs": [
     {
+      "id": "8435831",
+      "requisition_id": "51861",
+      "title": "[2027] Engine Software Engineer, Early Career",
+      "location": "San Mateo, CA, United States",
+      "employment_type": "unknown",
+      "url": "https://careers.roblox.com/jobs/8435831?gh_jid=8435831",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-12-15T18:19:40-05:00",
+      "employer_updated_at": "2026-12-15T18:19:40-05:00",
+      "source": "greenhouse",
+      "source_links": [
+        "https://careers.roblox.com/jobs/8435831?gh_jid=8435831"
+      ],
+      "employer": "Roblox",
+      "employer_id": "roblox",
+      "first_seen_at": "2026-12-16T03:50:57+00:00",
+      "tracker_published_at": "2026-12-16T03:50:57+00:00",
+      "status": "open",
+      "eligibility": "2027 mentioned — review requirements",
+      "employment": "full-time",
+      "evidence": "[2027] engine software engineer, early career",
+      "review_required": true,
+      "listing_section": "new_grad_2027",
+      "secondary_reasons": []
+    },
+    {
+      "id": "8430269",
+      "requisition_id": "51866",
+      "title": "[2027] Frontend Software Engineer, Early Career",
+      "location": "San Mateo, CA, United States",
+      "employment_type": "unknown",
+      "url": "https://careers.roblox.com/jobs/8430269?gh_jid=8430269",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-12-15T18:19:17-05:00",
+      "employer_updated_at": "2026-12-15T18:19:17-05:00",
+      "source": "greenhouse",
+      "source_links": [
+        "https://careers.roblox.com/jobs/8430269?gh_jid=8430269"
+      ],
+      "employer": "Roblox",
+      "employer_id": "roblox",
+      "first_seen_at": "2026-12-16T03:50:57+00:00",
+      "tracker_published_at": "2026-12-16T03:50:57+00:00",
+      "status": "open",
+      "eligibility": "2027 mentioned — review requirements",
+      "employment": "full-time",
+      "evidence": "[2027] frontend software engineer, early career",
+      "review_required": true,
+      "listing_section": "new_grad_2027",
+      "secondary_reasons": []
+    },
+    {
+      "id": "8431693",
+      "requisition_id": "51870",
+      "title": "[2027] Security Software Engineer, Early Career",
+      "location": "San Mateo, CA, United States",
+      "employment_type": "unknown",
+      "url": "https://careers.roblox.com/jobs/8431693?gh_jid=8431693",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-12-15T18:18:49-05:00",
+      "employer_updated_at": "2026-12-15T18:18:49-05:00",
+      "source": "greenhouse",
+      "source_links": [
+        "https://careers.roblox.com/jobs/8431693?gh_jid=8431693"
+      ],
+      "employer": "Roblox",
+      "employer_id": "roblox",
+      "first_seen_at": "2026-12-16T03:50:57+00:00",
+      "tracker_published_at": "2026-12-16T03:50:57+00:00",
+      "status": "open",
+      "eligibility": "2027 mentioned — review requirements",
+      "employment": "full-time",
+      "evidence": "[2027] security software engineer, early career",
+      "review_required": true,
+      "listing_section": "new_grad_2027",
+      "secondary_reasons": []
+    },
+    {
+      "id": "8486186",
+      "requisition_id": "53804",
+      "title": "[2027] Machine Learning Engineer, Early Career",
+      "location": "San Mateo, CA, United States",
+      "employment_type": "unknown",
+      "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-12-15T18:18:48-05:00",
+      "employer_updated_at": "2026-12-15T18:18:48-05:00",
+      "source": "greenhouse",
+      "source_links": [
+        "https://careers.roblox.com/jobs/8486186?gh_jid=8486186"
+      ],
+      "employer": "Roblox",
+      "employer_id": "roblox",
+      "first_seen_at": "2026-12-16T03:50:57+00:00",
+      "tracker_published_at": "2026-12-16T03:50:57+00:00",
+      "status": "open",
+      "eligibility": "2027 mentioned — review requirements",
+      "employment": "full-time",
+      "evidence": "[2027] machine learning engineer, early career",
+      "review_required": true,
+      "listing_section": "new_grad_2027",
+      "secondary_reasons": []
+    },
+    {
       "id": "8410762002",
       "requisition_id": "CSQ227R222",
       "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
@@ -9,7 +113,7 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
       "employer_posted_at": null,
       "employer_published_at": "2026-12-14T16:42:19-05:00",
-      "employer_updated_at": "2026-12-14T16:42:19-05:00",
+      "employer_updated_at": "2026-12-15T19:06:05-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002"
@@ -321,15 +425,15 @@
       "secondary_reasons": []
     },
     {
-      "id": "8931345002",
+      "id": "8931343002",
       "requisition_id": "R9319",
       "title": "Software Dev Engineer I - Security Platform",
-      "location": "Irvine, CA",
+      "location": "Seattle, WA",
       "employment_type": "unknown",
-      "url": "https://job-boards.greenhouse.io/twitch/jobs/8931345002",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8931343002",
       "employer_posted_at": null,
-      "employer_published_at": "2026-11-04T18:50:00-05:00",
-      "employer_updated_at": "2026-11-04T18:50:00-05:00",
+      "employer_published_at": "2026-11-04T18:49:58-05:00",
+      "employer_updated_at": "2026-11-04T18:49:58-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://job-boards.greenhouse.io/twitch/jobs/8929545002",
@@ -4692,8 +4796,8 @@
       "id": "analog-devices",
       "name": "Analog Devices",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "analogdevices.wd1.myworkdayjobs.com",
@@ -4705,7 +4809,7 @@
         "provenance": "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Associate-Machine-Learning-Engineer_R266607-1",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "anduril",
@@ -4799,8 +4903,8 @@
       "id": "applied-materials",
       "name": "Applied Materials",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "amat.wd1.myworkdayjobs.com",
@@ -4812,7 +4916,7 @@
         "provenance": "https://amat.wd1.myworkdayjobs.com/External",
         "scope": "2027 keyword search on this board."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "applovin",
@@ -5079,8 +5183,8 @@
       "id": "boeing",
       "name": "Boeing",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "boeing.wd1.myworkdayjobs.com",
@@ -5092,7 +5196,7 @@
         "provenance": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026520254",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "booking-holdings",
@@ -7037,8 +7141,8 @@
       "id": "iqvia",
       "name": "IQVIA",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "iqvia.wd1.myworkdayjobs.com",
@@ -7050,7 +7154,7 @@
         "provenance": "https://iqvia.wd1.myworkdayjobs.com/iqvia/job/Atlanta-GA/MedTech-Field-Service-Software-Tech-Entry-level---Southeast-US_R1569834",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "iron-mountain",
@@ -8473,8 +8577,8 @@
       "id": "resmed",
       "name": "ResMed",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "resmed.wd3.myworkdayjobs.com",
@@ -8486,7 +8590,7 @@
         "provenance": "https://resmed.wd3.myworkdayjobs.com/resmed_external_careers/job/San-Diego-CA-United-States/Associate-Software-Engineer_JR_053889-1",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "revvity",
@@ -9845,5 +9949,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2026-12-15T08:23:31+00:00"
+  "snapshot_at": "2026-12-16T03:50:57+00:00"
 }

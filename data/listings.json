@@ -1,6 +1,32 @@
 {
   "jobs": [
     {
+      "id": "8986120002",
+      "requisition_id": "R9355",
+      "title": "Software Engineer I, Creator Monetization",
+      "location": "San Francisco, CA",
+      "employment_type": "unknown",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8986120002",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-12-17T16:23:55-05:00",
+      "employer_updated_at": "2026-12-17T16:38:40-05:00",
+      "source": "greenhouse",
+      "source_links": [
+        "https://job-boards.greenhouse.io/twitch/jobs/8986120002"
+      ],
+      "employer": "Twitch",
+      "employer_id": "twitch",
+      "first_seen_at": "2026-12-17T23:30:58+00:00",
+      "tracker_published_at": "2026-12-17T23:30:58+00:00",
+      "status": "open",
+      "eligibility": "general entry-level — review 2027 eligibility",
+      "employment": "full-time unverified — review",
+      "evidence": "engineer i",
+      "review_required": true,
+      "listing_section": "general_early_career",
+      "secondary_reasons": []
+    },
+    {
       "id": "cf34f80e-fe5c-454d-bc9a-4c59993ffda0",
       "requisition_id": null,
       "title": "Software Engineer New Grad, Machine Learning Platform - Quora (Remote)",
@@ -925,32 +951,6 @@
       "eligibility": "2027 mentioned — review requirements",
       "employment": "full-time unverified — review",
       "evidence": "graduates we are looking for the best and brightest spring/summer of 2027",
-      "review_required": true,
-      "listing_section": "new_grad_2027",
-      "secondary_reasons": []
-    },
-    {
-      "id": "4736426005",
-      "requisition_id": "UR-2027-PSNG",
-      "title": "Software Engineer, Public Sector - New Grad",
-      "location": "San Francisco, CA",
-      "employment_type": "unknown",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005",
-      "employer_posted_at": null,
-      "employer_published_at": "2026-09-23T13:55:35-04:00",
-      "employer_updated_at": "2026-11-18T19:40:55-05:00",
-      "source": "greenhouse",
-      "source_links": [
-        "https://job-boards.greenhouse.io/scaleai/jobs/4736426005"
-      ],
-      "employer": "Scale AI",
-      "employer_id": "scale-ai",
-      "first_seen_at": "2026-10-05T17:45:05+00:00",
-      "tracker_published_at": "2026-10-05T17:45:05+00:00",
-      "status": "open",
-      "eligibility": "2027 mentioned — review requirements",
-      "employment": "full-time",
-      "evidence": "graduation date in fall 2026 or spring 2027",
       "review_required": true,
       "listing_section": "new_grad_2027",
       "secondary_reasons": []
@@ -2205,6 +2205,34 @@
       "eligibility": "general entry-level — review 2027 eligibility",
       "employment": "full-time",
       "evidence": "entry level",
+      "review_required": true,
+      "listing_section": "secondary",
+      "secondary_reasons": [
+        "verification_pending"
+      ]
+    },
+    {
+      "id": "4736426005",
+      "requisition_id": "UR-2027-PSNG",
+      "title": "Software Engineer, Public Sector - New Grad",
+      "location": "San Francisco, CA",
+      "employment_type": "unknown",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-09-23T13:55:35-04:00",
+      "employer_updated_at": "2026-11-18T19:40:55-05:00",
+      "source": "greenhouse",
+      "source_links": [
+        "https://job-boards.greenhouse.io/scaleai/jobs/4736426005"
+      ],
+      "employer": "Scale AI",
+      "employer_id": "scale-ai",
+      "first_seen_at": "2026-10-05T17:45:05+00:00",
+      "tracker_published_at": "2026-10-05T17:45:05+00:00",
+      "status": "missing — verification pending",
+      "eligibility": "2027 mentioned — review requirements",
+      "employment": "full-time",
+      "evidence": "graduation date in fall 2026 or spring 2027",
       "review_required": true,
       "listing_section": "secondary",
       "secondary_reasons": [
@@ -5222,8 +5250,8 @@
       "id": "boeing",
       "name": "Boeing",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "boeing.wd1.myworkdayjobs.com",
@@ -5235,7 +5263,7 @@
         "provenance": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026520254",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "booking-holdings",
@@ -8616,8 +8644,8 @@
       "id": "resmed",
       "name": "ResMed",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "resmed.wd3.myworkdayjobs.com",
@@ -8629,7 +8657,7 @@
         "provenance": "https://resmed.wd3.myworkdayjobs.com/resmed_external_careers/job/San-Diego-CA-United-States/Associate-Software-Engineer_JR_053889-1",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "revvity",
@@ -9988,5 +10016,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2026-12-17T19:59:34+00:00"
+  "snapshot_at": "2026-12-17T23:30:58+00:00"
 }

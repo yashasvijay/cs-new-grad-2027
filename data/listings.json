@@ -478,32 +478,6 @@
       "secondary_reasons": []
     },
     {
-      "id": "27b4c175b59b104a2b24efcf64920000",
-      "requisition_id": "01884645",
-      "title": "Software Engineer I - (Onsite)",
-      "location": "US-AZ-TUCSON-805 ~ 1151 E Hermans Rd ~ BLDG 805",
-      "employment_type": "Full time",
-      "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I----Onsite-_01884645",
-      "source": "workday",
-      "employer_posted_at": null,
-      "employer_published_at": "2026-10-27",
-      "employer_updated_at": null,
-      "source_links": [
-        "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I----Onsite-_01884645"
-      ],
-      "employer": "RTX Corporation",
-      "employer_id": "rtx-corporation",
-      "first_seen_at": "2026-10-27T23:57:27+00:00",
-      "tracker_published_at": "2026-10-27T23:57:27+00:00",
-      "status": "open",
-      "eligibility": "general entry-level — review 2027 eligibility",
-      "employment": "full-time",
-      "evidence": "engineer i",
-      "review_required": true,
-      "listing_section": "general_early_career",
-      "secondary_reasons": []
-    },
-    {
       "id": "8917377002",
       "requisition_id": "R9312",
       "title": "Software Engineer I - Engagement Growth",
@@ -2235,6 +2209,34 @@
       "eligibility": "2027 mentioned — review requirements",
       "employment": "full-time",
       "evidence": "2027 new grad information security engineer",
+      "review_required": true,
+      "listing_section": "secondary",
+      "secondary_reasons": [
+        "verification_pending"
+      ]
+    },
+    {
+      "id": "27b4c175b59b104a2b24efcf64920000",
+      "requisition_id": "01884645",
+      "title": "Software Engineer I - (Onsite)",
+      "location": "US-AZ-TUCSON-805 ~ 1151 E Hermans Rd ~ BLDG 805",
+      "employment_type": "Full time",
+      "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I----Onsite-_01884645",
+      "source": "workday",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-10-27",
+      "employer_updated_at": null,
+      "source_links": [
+        "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I----Onsite-_01884645"
+      ],
+      "employer": "RTX Corporation",
+      "employer_id": "rtx-corporation",
+      "first_seen_at": "2026-10-27T23:57:27+00:00",
+      "tracker_published_at": "2026-10-27T23:57:27+00:00",
+      "status": "missing — verification pending",
+      "eligibility": "general entry-level — review 2027 eligibility",
+      "employment": "full-time",
+      "evidence": "engineer i",
       "review_required": true,
       "listing_section": "secondary",
       "secondary_reasons": [
@@ -7517,8 +7519,8 @@
       "id": "leidos",
       "name": "Leidos",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "leidos.wd5.myworkdayjobs.com",
@@ -7530,7 +7532,7 @@
         "provenance": "https://leidos.wd5.myworkdayjobs.com/external/job/Bethesda-MD/Jr-Software-Engineer_R-00175979",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "lennar",
@@ -7698,8 +7700,8 @@
       "id": "mastercard",
       "name": "Mastercard",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "mastercard.wd1.myworkdayjobs.com",
@@ -7711,7 +7713,7 @@
         "provenance": "https://mastercard.wd1.myworkdayjobs.com/Campus",
         "scope": "Configured keyword searches on this board; other boards and untagged postings may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "mccormick-company",
@@ -8705,8 +8707,8 @@
       "id": "resmed",
       "name": "ResMed",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "resmed.wd3.myworkdayjobs.com",
@@ -8718,7 +8720,7 @@
         "provenance": "https://resmed.wd3.myworkdayjobs.com/resmed_external_careers/job/San-Diego-CA-United-States/Associate-Software-Engineer_JR_053889-1",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "revvity",
@@ -8813,8 +8815,8 @@
       "id": "rtx-corporation",
       "name": "RTX Corporation",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "globalhr.wd5.myworkdayjobs.com",
@@ -8826,7 +8828,7 @@
         "provenance": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Software-Engineer-I--Onsite-_01877495",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "s-p-global",
@@ -9629,8 +9631,8 @@
       "id": "visa-inc",
       "name": "Visa Inc.",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "visa.wd5.myworkdayjobs.com",
@@ -9644,7 +9646,7 @@
         "provenance": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers",
         "scope": "Configured keyword searches on this board; other boards and untagged postings may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "vistra-corp",
@@ -10077,5 +10079,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2026-12-18T23:31:10+00:00"
+  "snapshot_at": "2026-12-19T02:34:09+00:00"
 }

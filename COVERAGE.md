@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2026-12-18T23:31:10+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2026-12-19T02:34:09+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|
@@ -307,7 +307,7 @@ Snapshot: 2026-12-18T23:31:10+00:00. Planned employers are not monitored. Curren
 | Labcorp | planned | not checked | True |
 | Lam Research | planned | not checked | True |
 | Las Vegas Sands | planned | not checked | True |
-| Leidos | monitored | failed | True |
+| Leidos | monitored | healthy | False |
 | Lennar | planned | not checked | True |
 | Lennox International | planned | not checked | True |
 | Lilly (Eli) | planned | not checked | True |
@@ -326,7 +326,7 @@ Snapshot: 2026-12-18T23:31:10+00:00. Planned employers are not monitored. Curren
 | Martin Marietta Materials | planned | not checked | True |
 | Marvell Technology | planned | not checked | True |
 | Masco | planned | not checked | True |
-| Mastercard | monitored | healthy | False |
+| Mastercard | monitored | failed | True |
 | McCormick & Company | planned | not checked | True |
 | McDonald's | planned | not checked | True |
 | McKesson Corporation | planned | not checked | True |
@@ -426,7 +426,7 @@ Snapshot: 2026-12-18T23:31:10+00:00. Planned employers are not monitored. Curren
 | Regions Financial Corporation | planned | not checked | True |
 | Replit | monitored | healthy | False |
 | Republic Services | planned | not checked | True |
-| ResMed | monitored | healthy | False |
+| ResMed | monitored | failed | True |
 | Revvity | planned | not checked | True |
 | Robinhood | monitored | healthy | False |
 | Robinhood Markets | planned | not checked | True |
@@ -436,7 +436,7 @@ Snapshot: 2026-12-18T23:31:10+00:00. Planned employers are not monitored. Curren
 | Roper Technologies | planned | not checked | True |
 | Ross Stores | planned | not checked | True |
 | Royal Caribbean Group | planned | not checked | True |
-| RTX Corporation | monitored | failed | True |
+| RTX Corporation | monitored | healthy | False |
 | S&P Global | planned | not checked | True |
 | Salesforce | planned | not checked | True |
 | Sandisk | planned | not checked | True |
@@ -519,7 +519,7 @@ Snapshot: 2026-12-18T23:31:10+00:00. Planned employers are not monitored. Curren
 | Vertiv | planned | not checked | True |
 | Viatris | planned | not checked | True |
 | Vici Properties | planned | not checked | True |
-| Visa Inc. | monitored | failed | True |
+| Visa Inc. | monitored | healthy | False |
 | Vistra Corp. | planned | not checked | True |
 | Vivmark Residential | planned | not checked | True |
 | Vulcan Materials Company | planned | not checked | True |

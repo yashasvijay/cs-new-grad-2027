@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2026-12-19T08:31:09+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2026-12-19T14:34:31+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|
@@ -76,7 +76,7 @@ Snapshot: 2026-12-19T08:31:09+00:00. Planned employers are not monitored. Curren
 | Block, Inc. | planned | not checked | True |
 | Bloom Energy | planned | not checked | True |
 | BNY Mellon | planned | not checked | True |
-| Boeing | monitored | failed | True |
+| Boeing | monitored | healthy | False |
 | Booking Holdings | planned | not checked | True |
 | Boston Scientific | planned | not checked | True |
 | Bristol Myers Squibb | planned | not checked | True |

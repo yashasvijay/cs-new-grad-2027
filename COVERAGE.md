@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2026-12-20T10:40:54+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2026-12-20T15:51:11+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|
@@ -9,7 +9,7 @@ Snapshot: 2026-12-20T10:40:54+00:00. Planned employers are not monitored. Curren
 | Abbott Laboratories | planned | not checked | True |
 | AbbVie | planned | not checked | True |
 | Accenture | planned | not checked | True |
-| Adobe Inc. | monitored | healthy | False |
+| Adobe Inc. | monitored | failed | True |
 | Advanced Micro Devices | planned | not checked | True |
 | AES Corporation | planned | not checked | True |
 | Aflac | planned | not checked | True |
@@ -37,7 +37,7 @@ Snapshot: 2026-12-20T10:40:54+00:00. Planned employers are not monitored. Curren
 | Ametek | planned | not checked | True |
 | Amgen | planned | not checked | True |
 | Amphenol | planned | not checked | True |
-| Analog Devices | monitored | healthy | False |
+| Analog Devices | monitored | failed | True |
 | Anduril | monitored | healthy | False |
 | Anthropic | monitored | healthy | False |
 | Aon plc | planned | not checked | True |
@@ -112,7 +112,7 @@ Snapshot: 2026-12-20T10:40:54+00:00. Planned employers are not monitored. Curren
 | Chipotle Mexican Grill | planned | not checked | True |
 | Chubb Limited | planned | not checked | True |
 | Church & Dwight | planned | not checked | True |
-| Ciena | monitored | healthy | False |
+| Ciena | monitored | failed | True |
 | Cigna | planned | not checked | True |
 | Cincinnati Financial | planned | not checked | True |
 | Cintas | planned | not checked | True |
@@ -281,7 +281,7 @@ Snapshot: 2026-12-20T10:40:54+00:00. Planned employers are not monitored. Curren
 | Intuitive Surgical | planned | not checked | True |
 | Invesco | planned | not checked | True |
 | Invitation Homes | planned | not checked | True |
-| IQVIA | monitored | failed | True |
+| IQVIA | monitored | healthy | False |
 | Iron Mountain | planned | not checked | True |
 | IXL Learning | monitored | healthy | False |
 | J.B. Hunt | planned | not checked | True |

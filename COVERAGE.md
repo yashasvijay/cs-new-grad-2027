@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2026-12-21T23:49:44+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2026-12-22T04:25:44+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|
@@ -9,7 +9,7 @@ Snapshot: 2026-12-21T23:49:44+00:00. Planned employers are not monitored. Curren
 | Abbott Laboratories | planned | not checked | True |
 | AbbVie | planned | not checked | True |
 | Accenture | planned | not checked | True |
-| Adobe Inc. | monitored | failed | True |
+| Adobe Inc. | monitored | healthy | False |
 | Advanced Micro Devices | planned | not checked | True |
 | AES Corporation | planned | not checked | True |
 | Aflac | planned | not checked | True |

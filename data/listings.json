@@ -4664,8 +4664,8 @@
       "id": "adobe-inc",
       "name": "Adobe Inc.",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "adobe.wd5.myworkdayjobs.com",
@@ -4677,7 +4677,7 @@
         "provenance": "https://adobe.wd5.myworkdayjobs.com/external_experienced",
         "scope": "2027 keyword search on this board."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "advanced-micro-devices",
@@ -10079,5 +10079,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2026-12-21T23:49:44+00:00"
+  "snapshot_at": "2026-12-22T04:25:44+00:00"
 }

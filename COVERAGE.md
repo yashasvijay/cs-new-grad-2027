@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2026-12-22T04:25:44+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2026-12-22T11:57:42+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|
@@ -37,7 +37,7 @@ Snapshot: 2026-12-22T04:25:44+00:00. Planned employers are not monitored. Curren
 | Ametek | planned | not checked | True |
 | Amgen | planned | not checked | True |
 | Amphenol | planned | not checked | True |
-| Analog Devices | monitored | failed | True |
+| Analog Devices | monitored | healthy | False |
 | Anduril | monitored | healthy | False |
 | Anthropic | monitored | healthy | False |
 | Aon plc | planned | not checked | True |
@@ -76,7 +76,7 @@ Snapshot: 2026-12-22T04:25:44+00:00. Planned employers are not monitored. Curren
 | Block, Inc. | planned | not checked | True |
 | Bloom Energy | planned | not checked | True |
 | BNY Mellon | planned | not checked | True |
-| Boeing | monitored | failed | True |
+| Boeing | monitored | healthy | False |
 | Booking Holdings | planned | not checked | True |
 | Boston Scientific | planned | not checked | True |
 | Bristol Myers Squibb | planned | not checked | True |
@@ -112,7 +112,7 @@ Snapshot: 2026-12-22T04:25:44+00:00. Planned employers are not monitored. Curren
 | Chipotle Mexican Grill | planned | not checked | True |
 | Chubb Limited | planned | not checked | True |
 | Church & Dwight | planned | not checked | True |
-| Ciena | monitored | failed | True |
+| Ciena | monitored | healthy | False |
 | Cigna | planned | not checked | True |
 | Cincinnati Financial | planned | not checked | True |
 | Cintas | planned | not checked | True |
@@ -235,7 +235,7 @@ Snapshot: 2026-12-22T04:25:44+00:00. Planned employers are not monitored. Curren
 | Generac | planned | not checked | True |
 | General Dynamics | planned | not checked | True |
 | General Mills | planned | not checked | True |
-| General Motors | monitored | failed | True |
+| General Motors | monitored | healthy | False |
 | Genuine Parts Company | planned | not checked | True |
 | Gilead Sciences | planned | not checked | True |
 | Global Payments | planned | not checked | True |
@@ -281,7 +281,7 @@ Snapshot: 2026-12-22T04:25:44+00:00. Planned employers are not monitored. Curren
 | Intuitive Surgical | planned | not checked | True |
 | Invesco | planned | not checked | True |
 | Invitation Homes | planned | not checked | True |
-| IQVIA | monitored | failed | True |
+| IQVIA | monitored | healthy | False |
 | Iron Mountain | planned | not checked | True |
 | IXL Learning | monitored | healthy | False |
 | J.B. Hunt | planned | not checked | True |
@@ -326,7 +326,7 @@ Snapshot: 2026-12-22T04:25:44+00:00. Planned employers are not monitored. Curren
 | Martin Marietta Materials | planned | not checked | True |
 | Marvell Technology | planned | not checked | True |
 | Masco | planned | not checked | True |
-| Mastercard | monitored | failed | True |
+| Mastercard | monitored | healthy | False |
 | McCormick & Company | planned | not checked | True |
 | McDonald's | planned | not checked | True |
 | McKesson Corporation | planned | not checked | True |
@@ -364,7 +364,7 @@ Snapshot: 2026-12-22T04:25:44+00:00. Planned employers are not monitored. Curren
 | Nordson Corporation | planned | not checked | True |
 | Norfolk Southern | planned | not checked | True |
 | Northern Trust | planned | not checked | True |
-| Northrop Grumman | monitored | failed | True |
+| Northrop Grumman | monitored | healthy | False |
 | Norwegian Cruise Line Holdings | planned | not checked | True |
 | Notion | monitored | healthy | False |
 | NRG Energy | planned | not checked | True |
@@ -461,7 +461,7 @@ Snapshot: 2026-12-22T04:25:44+00:00. Planned employers are not monitored. Curren
 | Southwest Airlines | planned | not checked | True |
 | Stanley Black & Decker | planned | not checked | True |
 | Starbucks | planned | not checked | True |
-| State Street Corporation | monitored | failed | True |
+| State Street Corporation | monitored | healthy | False |
 | Steel Dynamics | planned | not checked | True |
 | Steris | planned | not checked | True |
 | Stripe | monitored | healthy | False |

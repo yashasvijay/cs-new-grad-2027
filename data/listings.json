@@ -395,6 +395,33 @@
       "secondary_reasons": []
     },
     {
+      "id": "8949388002",
+      "requisition_id": "R9323",
+      "title": "Software Engineer I, Commerce",
+      "location": "Seattle, WA",
+      "employment_type": "unknown",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8949388002",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-11-17T19:30:12-05:00",
+      "employer_updated_at": "2026-12-16T14:44:37-05:00",
+      "source": "greenhouse",
+      "source_links": [
+        "https://job-boards.greenhouse.io/twitch/jobs/8934067002",
+        "https://job-boards.greenhouse.io/twitch/jobs/8949388002"
+      ],
+      "employer": "Twitch",
+      "employer_id": "twitch",
+      "first_seen_at": "2026-11-20T08:12:42+00:00",
+      "tracker_published_at": "2026-11-20T08:12:42+00:00",
+      "status": "open",
+      "eligibility": "general entry-level — review 2027 eligibility",
+      "employment": "full-time unverified — review",
+      "evidence": "engineer i",
+      "review_required": true,
+      "listing_section": "general_early_career",
+      "secondary_reasons": []
+    },
+    {
       "id": "8384186",
       "requisition_id": "48577",
       "title": "[2027] Data Scientist - PhD Early Career - Safety",
@@ -423,41 +450,14 @@
       ]
     },
     {
-      "id": "8934067002",
-      "requisition_id": "R9323",
-      "title": "Software Engineer I, Commerce",
-      "location": "San Francisco, CA",
-      "employment_type": "unknown",
-      "url": "https://job-boards.greenhouse.io/twitch/jobs/8934067002",
-      "employer_posted_at": null,
-      "employer_published_at": "2026-11-11T13:39:50-05:00",
-      "employer_updated_at": "2026-12-16T14:44:37-05:00",
-      "source": "greenhouse",
-      "source_links": [
-        "https://job-boards.greenhouse.io/twitch/jobs/8934067002",
-        "https://job-boards.greenhouse.io/twitch/jobs/8949388002"
-      ],
-      "employer": "Twitch",
-      "employer_id": "twitch",
-      "first_seen_at": "2026-11-20T08:12:42+00:00",
-      "tracker_published_at": "2026-11-20T08:12:42+00:00",
-      "status": "open",
-      "eligibility": "general entry-level — review 2027 eligibility",
-      "employment": "full-time unverified — review",
-      "evidence": "engineer i",
-      "review_required": true,
-      "listing_section": "general_early_career",
-      "secondary_reasons": []
-    },
-    {
-      "id": "8931345002",
+      "id": "8931343002",
       "requisition_id": "R9319",
       "title": "Software Dev Engineer I - Security Platform",
-      "location": "Irvine, CA",
+      "location": "Seattle, WA",
       "employment_type": "unknown",
-      "url": "https://job-boards.greenhouse.io/twitch/jobs/8931345002",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8931343002",
       "employer_posted_at": null,
-      "employer_published_at": "2026-11-04T18:50:00-05:00",
+      "employer_published_at": "2026-11-04T18:49:58-05:00",
       "employer_updated_at": "2026-12-16T14:44:37-05:00",
       "source": "greenhouse",
       "source_links": [
@@ -551,32 +551,6 @@
       "eligibility": "general entry-level — review 2027 eligibility",
       "employment": "full-time unverified — review",
       "evidence": "engineer i",
-      "review_required": true,
-      "listing_section": "general_early_career",
-      "secondary_reasons": []
-    },
-    {
-      "id": "5494e6a1-a973-46af-b9f3-57208eb91b52",
-      "requisition_id": null,
-      "title": "Full Stack Software Engineer, New Grad - Quora (Remote)",
-      "location": "Remote - Multiple Locations; United States; Canada",
-      "employment_type": "FullTime",
-      "url": "https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52",
-      "employer_posted_at": null,
-      "employer_published_at": "2026-10-20T22:09:06.486+00:00",
-      "employer_updated_at": null,
-      "source": "ashby",
-      "source_links": [
-        "https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52"
-      ],
-      "employer": "Quora",
-      "employer_id": "quora",
-      "first_seen_at": "2026-10-20T23:28:05+00:00",
-      "tracker_published_at": "2026-10-20T23:28:05+00:00",
-      "status": "open",
-      "eligibility": "general entry-level — review 2027 eligibility",
-      "employment": "full-time",
-      "evidence": "new grad",
       "review_required": true,
       "listing_section": "general_early_career",
       "secondary_reasons": []
@@ -2787,6 +2761,37 @@
       "eligibility": "general entry-level — review 2027 eligibility",
       "employment": "full-time unverified — review",
       "evidence": "engineer i",
+      "review_required": true,
+      "listing_section": "secondary",
+      "secondary_reasons": [
+        "closed"
+      ]
+    },
+    {
+      "id": "5494e6a1-a973-46af-b9f3-57208eb91b52",
+      "requisition_id": null,
+      "title": "Full Stack Software Engineer, New Grad - Quora (Remote)",
+      "location": "Remote - Multiple Locations; United States; Canada",
+      "employment_type": "FullTime",
+      "url": "https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-10-20T22:09:06.486+00:00",
+      "employer_updated_at": null,
+      "source": "ashby",
+      "source_links": [
+        "https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52"
+      ],
+      "employer": "Quora",
+      "employer_id": "quora",
+      "first_seen_at": "2026-10-20T23:28:05+00:00",
+      "tracker_published_at": "2026-10-20T23:28:05+00:00",
+      "status": "closed",
+      "link_closed": true,
+      "link_review_required": false,
+      "closure_reason": "Posting link returns HTTP 404",
+      "eligibility": "general entry-level — review 2027 eligibility",
+      "employment": "full-time",
+      "evidence": "new grad",
       "review_required": true,
       "listing_section": "secondary",
       "secondary_reasons": [
@@ -5033,8 +5038,8 @@
       "id": "applied-materials",
       "name": "Applied Materials",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "amat.wd1.myworkdayjobs.com",
@@ -5046,7 +5051,7 @@
         "provenance": "https://amat.wd1.myworkdayjobs.com/External",
         "scope": "2027 keyword search on this board."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "applovin",
@@ -6828,8 +6833,8 @@
       "id": "general-motors",
       "name": "General Motors",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "generalmotors.wd5.myworkdayjobs.com",
@@ -6841,7 +6846,7 @@
         "provenance": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "genuine-parts-company",
@@ -7519,8 +7524,8 @@
       "id": "leidos",
       "name": "Leidos",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "leidos.wd5.myworkdayjobs.com",
@@ -7532,7 +7537,7 @@
         "provenance": "https://leidos.wd5.myworkdayjobs.com/external/job/Bethesda-MD/Jr-Software-Engineer_R-00175979",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "lennar",
@@ -10079,5 +10084,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2026-12-23T22:18:21+00:00"
+  "snapshot_at": "2026-12-24T02:47:00+00:00"
 }

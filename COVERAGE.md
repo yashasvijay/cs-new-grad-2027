@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2026-12-23T22:18:21+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2026-12-24T02:47:00+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Snapshot: 2026-12-23T22:18:21+00:00. Planned employers are not monitored. Curren
 | Appian | monitored | healthy | False |
 | Apple Inc. | planned | not checked | True |
 | Applied Intuition | monitored | healthy | False |
-| Applied Materials | monitored | failed | True |
+| Applied Materials | monitored | healthy | False |
 | AppLovin | planned | not checked | True |
 | Aptiv | planned | not checked | True |
 | Arch Capital Group | planned | not checked | True |
@@ -235,7 +235,7 @@ Snapshot: 2026-12-23T22:18:21+00:00. Planned employers are not monitored. Curren
 | Generac | planned | not checked | True |
 | General Dynamics | planned | not checked | True |
 | General Mills | planned | not checked | True |
-| General Motors | monitored | failed | True |
+| General Motors | monitored | healthy | False |
 | Genuine Parts Company | planned | not checked | True |
 | Gilead Sciences | planned | not checked | True |
 | Global Payments | planned | not checked | True |
@@ -307,7 +307,7 @@ Snapshot: 2026-12-23T22:18:21+00:00. Planned employers are not monitored. Curren
 | Labcorp | planned | not checked | True |
 | Lam Research | planned | not checked | True |
 | Las Vegas Sands | planned | not checked | True |
-| Leidos | monitored | failed | True |
+| Leidos | monitored | healthy | False |
 | Lennar | planned | not checked | True |
 | Lennox International | planned | not checked | True |
 | Lilly (Eli) | planned | not checked | True |

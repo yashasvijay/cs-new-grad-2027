@@ -5038,8 +5038,8 @@
       "id": "applied-materials",
       "name": "Applied Materials",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "amat.wd1.myworkdayjobs.com",
@@ -5051,7 +5051,7 @@
         "provenance": "https://amat.wd1.myworkdayjobs.com/External",
         "scope": "2027 keyword search on this board."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "applovin",
@@ -7276,8 +7276,8 @@
       "id": "iqvia",
       "name": "IQVIA",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "iqvia.wd1.myworkdayjobs.com",
@@ -7289,7 +7289,7 @@
         "provenance": "https://iqvia.wd1.myworkdayjobs.com/iqvia/job/Atlanta-GA/MedTech-Field-Service-Software-Tech-Entry-level---Southeast-US_R1569834",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "iron-mountain",
@@ -10084,5 +10084,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2026-12-25T15:56:03+00:00"
+  "snapshot_at": "2026-12-25T21:09:57+00:00"
 }

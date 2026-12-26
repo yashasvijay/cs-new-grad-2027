@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2026-12-26T07:17:25+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2026-12-26T14:17:56+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|
@@ -37,7 +37,7 @@ Snapshot: 2026-12-26T07:17:25+00:00. Planned employers are not monitored. Curren
 | Ametek | planned | not checked | True |
 | Amgen | planned | not checked | True |
 | Amphenol | planned | not checked | True |
-| Analog Devices | monitored | failed | True |
+| Analog Devices | monitored | healthy | False |
 | Anduril | monitored | healthy | False |
 | Anthropic | monitored | healthy | False |
 | Aon plc | planned | not checked | True |
@@ -112,7 +112,7 @@ Snapshot: 2026-12-26T07:17:25+00:00. Planned employers are not monitored. Curren
 | Chipotle Mexican Grill | planned | not checked | True |
 | Chubb Limited | planned | not checked | True |
 | Church & Dwight | planned | not checked | True |
-| Ciena | monitored | failed | True |
+| Ciena | monitored | healthy | False |
 | Cigna | planned | not checked | True |
 | Cincinnati Financial | planned | not checked | True |
 | Cintas | planned | not checked | True |

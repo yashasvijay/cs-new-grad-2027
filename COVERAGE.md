@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2026-12-26T01:10:52+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2026-12-26T07:17:25+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|
@@ -37,7 +37,7 @@ Snapshot: 2026-12-26T01:10:52+00:00. Planned employers are not monitored. Curren
 | Ametek | planned | not checked | True |
 | Amgen | planned | not checked | True |
 | Amphenol | planned | not checked | True |
-| Analog Devices | monitored | healthy | False |
+| Analog Devices | monitored | failed | True |
 | Anduril | monitored | healthy | False |
 | Anthropic | monitored | healthy | False |
 | Aon plc | planned | not checked | True |
@@ -112,7 +112,7 @@ Snapshot: 2026-12-26T01:10:52+00:00. Planned employers are not monitored. Curren
 | Chipotle Mexican Grill | planned | not checked | True |
 | Chubb Limited | planned | not checked | True |
 | Church & Dwight | planned | not checked | True |
-| Ciena | monitored | healthy | False |
+| Ciena | monitored | failed | True |
 | Cigna | planned | not checked | True |
 | Cincinnati Financial | planned | not checked | True |
 | Cintas | planned | not checked | True |
@@ -235,7 +235,7 @@ Snapshot: 2026-12-26T01:10:52+00:00. Planned employers are not monitored. Curren
 | Generac | planned | not checked | True |
 | General Dynamics | planned | not checked | True |
 | General Mills | planned | not checked | True |
-| General Motors | monitored | healthy | False |
+| General Motors | monitored | failed | True |
 | Genuine Parts Company | planned | not checked | True |
 | Gilead Sciences | planned | not checked | True |
 | Global Payments | planned | not checked | True |
@@ -307,7 +307,7 @@ Snapshot: 2026-12-26T01:10:52+00:00. Planned employers are not monitored. Curren
 | Labcorp | planned | not checked | True |
 | Lam Research | planned | not checked | True |
 | Las Vegas Sands | planned | not checked | True |
-| Leidos | monitored | healthy | False |
+| Leidos | monitored | failed | True |
 | Lennar | planned | not checked | True |
 | Lennox International | planned | not checked | True |
 | Lilly (Eli) | planned | not checked | True |

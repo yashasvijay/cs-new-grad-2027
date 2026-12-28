@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2026-12-27T23:40:15+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2026-12-28T03:20:44+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|
@@ -112,7 +112,7 @@ Snapshot: 2026-12-27T23:40:15+00:00. Planned employers are not monitored. Curren
 | Chipotle Mexican Grill | planned | not checked | True |
 | Chubb Limited | planned | not checked | True |
 | Church & Dwight | planned | not checked | True |
-| Ciena | monitored | healthy | False |
+| Ciena | monitored | failed | True |
 | Cigna | planned | not checked | True |
 | Cincinnati Financial | planned | not checked | True |
 | Cintas | planned | not checked | True |
@@ -326,7 +326,7 @@ Snapshot: 2026-12-27T23:40:15+00:00. Planned employers are not monitored. Curren
 | Martin Marietta Materials | planned | not checked | True |
 | Marvell Technology | planned | not checked | True |
 | Masco | planned | not checked | True |
-| Mastercard | monitored | healthy | False |
+| Mastercard | monitored | failed | True |
 | McCormick & Company | planned | not checked | True |
 | McDonald's | planned | not checked | True |
 | McKesson Corporation | planned | not checked | True |
@@ -426,7 +426,7 @@ Snapshot: 2026-12-27T23:40:15+00:00. Planned employers are not monitored. Curren
 | Regions Financial Corporation | planned | not checked | True |
 | Replit | monitored | healthy | False |
 | Republic Services | planned | not checked | True |
-| ResMed | monitored | failed | True |
+| ResMed | monitored | healthy | False |
 | Revvity | planned | not checked | True |
 | Robinhood | monitored | healthy | False |
 | Robinhood Markets | planned | not checked | True |

@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2026-12-28T22:17:16+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2026-12-29T04:15:05+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|
@@ -37,7 +37,7 @@ Snapshot: 2026-12-28T22:17:16+00:00. Planned employers are not monitored. Curren
 | Ametek | planned | not checked | True |
 | Amgen | planned | not checked | True |
 | Amphenol | planned | not checked | True |
-| Analog Devices | monitored | failed | True |
+| Analog Devices | monitored | healthy | False |
 | Anduril | monitored | healthy | False |
 | Anthropic | monitored | healthy | False |
 | Aon plc | planned | not checked | True |
@@ -326,7 +326,7 @@ Snapshot: 2026-12-28T22:17:16+00:00. Planned employers are not monitored. Curren
 | Martin Marietta Materials | planned | not checked | True |
 | Marvell Technology | planned | not checked | True |
 | Masco | planned | not checked | True |
-| Mastercard | monitored | failed | True |
+| Mastercard | monitored | healthy | False |
 | McCormick & Company | planned | not checked | True |
 | McDonald's | planned | not checked | True |
 | McKesson Corporation | planned | not checked | True |
@@ -364,7 +364,7 @@ Snapshot: 2026-12-28T22:17:16+00:00. Planned employers are not monitored. Curren
 | Nordson Corporation | planned | not checked | True |
 | Norfolk Southern | planned | not checked | True |
 | Northern Trust | planned | not checked | True |
-| Northrop Grumman | monitored | healthy | False |
+| Northrop Grumman | monitored | failed | True |
 | Norwegian Cruise Line Holdings | planned | not checked | True |
 | Notion | monitored | healthy | False |
 | NRG Energy | planned | not checked | True |

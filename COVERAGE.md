@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2026-12-29T04:15:05+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2026-12-29T12:47:30+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|
@@ -76,7 +76,7 @@ Snapshot: 2026-12-29T04:15:05+00:00. Planned employers are not monitored. Curren
 | Block, Inc. | planned | not checked | True |
 | Bloom Energy | planned | not checked | True |
 | BNY Mellon | planned | not checked | True |
-| Boeing | monitored | failed | True |
+| Boeing | monitored | healthy | False |
 | Booking Holdings | planned | not checked | True |
 | Boston Scientific | planned | not checked | True |
 | Bristol Myers Squibb | planned | not checked | True |
@@ -112,7 +112,7 @@ Snapshot: 2026-12-29T04:15:05+00:00. Planned employers are not monitored. Curren
 | Chipotle Mexican Grill | planned | not checked | True |
 | Chubb Limited | planned | not checked | True |
 | Church & Dwight | planned | not checked | True |
-| Ciena | monitored | failed | True |
+| Ciena | monitored | healthy | False |
 | Cigna | planned | not checked | True |
 | Cincinnati Financial | planned | not checked | True |
 | Cintas | planned | not checked | True |
@@ -235,7 +235,7 @@ Snapshot: 2026-12-29T04:15:05+00:00. Planned employers are not monitored. Curren
 | Generac | planned | not checked | True |
 | General Dynamics | planned | not checked | True |
 | General Mills | planned | not checked | True |
-| General Motors | monitored | failed | True |
+| General Motors | monitored | healthy | False |
 | Genuine Parts Company | planned | not checked | True |
 | Gilead Sciences | planned | not checked | True |
 | Global Payments | planned | not checked | True |
@@ -307,7 +307,7 @@ Snapshot: 2026-12-29T04:15:05+00:00. Planned employers are not monitored. Curren
 | Labcorp | planned | not checked | True |
 | Lam Research | planned | not checked | True |
 | Las Vegas Sands | planned | not checked | True |
-| Leidos | monitored | failed | True |
+| Leidos | monitored | healthy | False |
 | Lennar | planned | not checked | True |
 | Lennox International | planned | not checked | True |
 | Lilly (Eli) | planned | not checked | True |
@@ -326,7 +326,7 @@ Snapshot: 2026-12-29T04:15:05+00:00. Planned employers are not monitored. Curren
 | Martin Marietta Materials | planned | not checked | True |
 | Marvell Technology | planned | not checked | True |
 | Masco | planned | not checked | True |
-| Mastercard | monitored | healthy | False |
+| Mastercard | monitored | failed | True |
 | McCormick & Company | planned | not checked | True |
 | McDonald's | planned | not checked | True |
 | McKesson Corporation | planned | not checked | True |

@@ -930,6 +930,32 @@
       "secondary_reasons": []
     },
     {
+      "id": "5211582007",
+      "requisition_id": "294",
+      "title": "Software Engineer, New Grad (2027)",
+      "location": "San Francisco",
+      "employment_type": "unknown",
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5211582007",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-09-18T11:45:25-04:00",
+      "employer_updated_at": "2026-12-29T15:27:21-05:00",
+      "source": "greenhouse",
+      "source_links": [
+        "https://job-boards.greenhouse.io/togetherai/jobs/5211582007"
+      ],
+      "employer": "Together AI",
+      "employer_id": "together-ai",
+      "first_seen_at": "2026-10-05T19:51:59+00:00",
+      "tracker_published_at": "2026-10-05T19:51:59+00:00",
+      "status": "open",
+      "eligibility": "2027 mentioned — review requirements",
+      "employment": "full-time",
+      "evidence": "software engineer, new grad (2027)",
+      "review_required": true,
+      "listing_section": "new_grad_2027",
+      "secondary_reasons": []
+    },
+    {
       "id": "8205427",
       "requisition_id": "ENG00504",
       "title": "Software Engineer-Engine-New Grad 2027",
@@ -3634,34 +3660,6 @@
       ]
     },
     {
-      "id": "5211582007",
-      "requisition_id": "294",
-      "title": "Software Engineer, New Grad (2027)",
-      "location": "San Francisco",
-      "employment_type": "unknown",
-      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5211582007",
-      "employer_posted_at": null,
-      "employer_published_at": "2026-09-18T11:45:25-04:00",
-      "employer_updated_at": "2026-09-23T12:49:24-04:00",
-      "source": "greenhouse",
-      "source_links": [
-        "https://job-boards.greenhouse.io/togetherai/jobs/5211582007"
-      ],
-      "employer": "Together AI",
-      "employer_id": "together-ai",
-      "first_seen_at": "2026-10-05T19:51:59+00:00",
-      "tracker_published_at": "2026-10-05T19:51:59+00:00",
-      "status": "closed",
-      "eligibility": "2027 mentioned — review requirements",
-      "employment": "full-time",
-      "evidence": "software engineer, new grad (2027)",
-      "review_required": true,
-      "listing_section": "secondary",
-      "secondary_reasons": [
-        "closed"
-      ]
-    },
-    {
       "id": "1ec29cec-d18f-417d-adc6-31adda87c687",
       "requisition_id": null,
       "title": "2027 New Graduate - Software Engineer",
@@ -4931,8 +4929,8 @@
       "id": "analog-devices",
       "name": "Analog Devices",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "analogdevices.wd1.myworkdayjobs.com",
@@ -4944,7 +4942,7 @@
         "provenance": "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Associate-Machine-Learning-Engineer_R266607-1",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "anduril",
@@ -5318,8 +5316,8 @@
       "id": "boeing",
       "name": "Boeing",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "boeing.wd1.myworkdayjobs.com",
@@ -5331,7 +5329,7 @@
         "provenance": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026520254",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "booking-holdings",
@@ -5672,8 +5670,8 @@
       "id": "ciena",
       "name": "Ciena",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "ciena.wd5.myworkdayjobs.com",
@@ -5685,7 +5683,7 @@
         "provenance": "https://ciena.wd5.myworkdayjobs.com/careers/job/Atlanta/WaveLogic-Software-Developer---New-Grad_R031608",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "cigna",
@@ -6833,8 +6831,8 @@
       "id": "general-motors",
       "name": "General Motors",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "generalmotors.wd5.myworkdayjobs.com",
@@ -6846,7 +6844,7 @@
         "provenance": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "genuine-parts-company",
@@ -7276,8 +7274,8 @@
       "id": "iqvia",
       "name": "IQVIA",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "iqvia.wd1.myworkdayjobs.com",
@@ -7289,7 +7287,7 @@
         "provenance": "https://iqvia.wd1.myworkdayjobs.com/iqvia/job/Atlanta-GA/MedTech-Field-Service-Software-Tech-Entry-level---Southeast-US_R1569834",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "iron-mountain",
@@ -7524,8 +7522,8 @@
       "id": "leidos",
       "name": "Leidos",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "leidos.wd5.myworkdayjobs.com",
@@ -7537,7 +7535,7 @@
         "provenance": "https://leidos.wd5.myworkdayjobs.com/external/job/Bethesda-MD/Jr-Software-Engineer_R-00175979",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "lennar",
@@ -8098,8 +8096,8 @@
       "id": "northrop-grumman",
       "name": "Northrop Grumman",
       "coverage": "monitored",
-      "health": "failed",
-      "verification_overdue": true,
+      "health": "healthy",
+      "verification_overdue": false,
       "source": {
         "adapter": "workday",
         "host": "ngc.wd1.myworkdayjobs.com",
@@ -8111,7 +8109,7 @@
         "provenance": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Alabama-Huntsville/Associate-Software-Engineer---Software-Engineer_R10249088",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": null
     },
     {
       "id": "norwegian-cruise-line-holdings",
@@ -10084,5 +10082,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2026-12-29T12:47:30+00:00"
+  "snapshot_at": "2026-12-29T20:30:36+00:00"
 }

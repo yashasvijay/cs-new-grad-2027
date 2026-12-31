@@ -191,7 +191,7 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
       "employer_posted_at": null,
       "employer_published_at": "2026-12-14T16:42:19-05:00",
-      "employer_updated_at": "2026-12-22T19:12:19-05:00",
+      "employer_updated_at": "2026-12-31T17:12:07-05:00",
       "source": "greenhouse",
       "source_links": [
         "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002"
@@ -2135,62 +2135,6 @@
       ]
     },
     {
-      "id": "42e9b81dbabc1001a6d35cb7d7940000",
-      "requisition_id": "R172085",
-      "title": "2027 University Graduate - Machine Learning Engineer",
-      "location": "San Jose; Waltham; San Francisco; Austin; Seattle; Lehi; New York",
-      "employment_type": "Full time",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085",
-      "source": "workday",
-      "employer_posted_at": null,
-      "employer_published_at": "2026-09-24",
-      "employer_updated_at": null,
-      "source_links": [
-        "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085"
-      ],
-      "employer": "Adobe Inc.",
-      "employer_id": "adobe-inc",
-      "first_seen_at": "2026-10-05T19:51:59+00:00",
-      "tracker_published_at": "2026-10-05T19:51:59+00:00",
-      "status": "missing — verification pending",
-      "eligibility": "2027 mentioned — review requirements",
-      "employment": "full-time",
-      "evidence": "2027 university graduate - machine learning engineer",
-      "review_required": true,
-      "listing_section": "secondary",
-      "secondary_reasons": [
-        "verification_pending"
-      ]
-    },
-    {
-      "id": "07a8ce9029511001a6cd688944cc0000",
-      "requisition_id": "R172083",
-      "title": "2027 University Graduate - Software Engineer",
-      "location": "San Jose; San Francisco; Austin; Seattle; Lehi; New York",
-      "employment_type": "Full time",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083",
-      "source": "workday",
-      "employer_posted_at": null,
-      "employer_published_at": "2026-09-24",
-      "employer_updated_at": null,
-      "source_links": [
-        "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083"
-      ],
-      "employer": "Adobe Inc.",
-      "employer_id": "adobe-inc",
-      "first_seen_at": "2026-10-05T19:51:59+00:00",
-      "tracker_published_at": "2026-10-05T19:51:59+00:00",
-      "status": "missing — verification pending",
-      "eligibility": "2027 mentioned — review requirements",
-      "employment": "full-time",
-      "evidence": "2027 university graduate - software engineer",
-      "review_required": true,
-      "listing_section": "secondary",
-      "secondary_reasons": [
-        "verification_pending"
-      ]
-    },
-    {
       "id": "25999",
       "requisition_id": "25999",
       "employer": "Atlassian",
@@ -3476,6 +3420,62 @@
       "eligibility": "general entry-level — review 2027 eligibility",
       "employment": "full-time",
       "evidence": "early career",
+      "review_required": true,
+      "listing_section": "secondary",
+      "secondary_reasons": [
+        "closed"
+      ]
+    },
+    {
+      "id": "42e9b81dbabc1001a6d35cb7d7940000",
+      "requisition_id": "R172085",
+      "title": "2027 University Graduate - Machine Learning Engineer",
+      "location": "San Jose; Waltham; San Francisco; Austin; Seattle; Lehi; New York",
+      "employment_type": "Full time",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085",
+      "source": "workday",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-09-24",
+      "employer_updated_at": null,
+      "source_links": [
+        "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085"
+      ],
+      "employer": "Adobe Inc.",
+      "employer_id": "adobe-inc",
+      "first_seen_at": "2026-10-05T19:51:59+00:00",
+      "tracker_published_at": "2026-10-05T19:51:59+00:00",
+      "status": "closed",
+      "eligibility": "2027 mentioned — review requirements",
+      "employment": "full-time",
+      "evidence": "2027 university graduate - machine learning engineer",
+      "review_required": true,
+      "listing_section": "secondary",
+      "secondary_reasons": [
+        "closed"
+      ]
+    },
+    {
+      "id": "07a8ce9029511001a6cd688944cc0000",
+      "requisition_id": "R172083",
+      "title": "2027 University Graduate - Software Engineer",
+      "location": "San Jose; San Francisco; Austin; Seattle; Lehi; New York",
+      "employment_type": "Full time",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083",
+      "source": "workday",
+      "employer_posted_at": null,
+      "employer_published_at": "2026-09-24",
+      "employer_updated_at": null,
+      "source_links": [
+        "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083"
+      ],
+      "employer": "Adobe Inc.",
+      "employer_id": "adobe-inc",
+      "first_seen_at": "2026-10-05T19:51:59+00:00",
+      "tracker_published_at": "2026-10-05T19:51:59+00:00",
+      "status": "closed",
+      "eligibility": "2027 mentioned — review requirements",
+      "employment": "full-time",
+      "evidence": "2027 university graduate - software engineer",
       "review_required": true,
       "listing_section": "secondary",
       "secondary_reasons": [
@@ -5320,8 +5320,8 @@
       "id": "boeing",
       "name": "Boeing",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "boeing.wd1.myworkdayjobs.com",
@@ -5333,7 +5333,7 @@
         "provenance": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026520254",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "booking-holdings",
@@ -5674,8 +5674,8 @@
       "id": "ciena",
       "name": "Ciena",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "ciena.wd5.myworkdayjobs.com",
@@ -5687,7 +5687,7 @@
         "provenance": "https://ciena.wd5.myworkdayjobs.com/careers/job/Atlanta/WaveLogic-Software-Developer---New-Grad_R031608",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "cigna",
@@ -6835,8 +6835,8 @@
       "id": "general-motors",
       "name": "General Motors",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "generalmotors.wd5.myworkdayjobs.com",
@@ -6848,7 +6848,7 @@
         "provenance": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "genuine-parts-company",
@@ -7278,8 +7278,8 @@
       "id": "iqvia",
       "name": "IQVIA",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "iqvia.wd1.myworkdayjobs.com",
@@ -7291,7 +7291,7 @@
         "provenance": "https://iqvia.wd1.myworkdayjobs.com/iqvia/job/Atlanta-GA/MedTech-Field-Service-Software-Tech-Entry-level---Southeast-US_R1569834",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "iron-mountain",
@@ -7526,8 +7526,8 @@
       "id": "leidos",
       "name": "Leidos",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "leidos.wd5.myworkdayjobs.com",
@@ -7539,7 +7539,7 @@
         "provenance": "https://leidos.wd5.myworkdayjobs.com/external/job/Bethesda-MD/Jr-Software-Engineer_R-00175979",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "lennar",
@@ -10086,5 +10086,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2026-12-31T17:49:06+00:00"
+  "snapshot_at": "2026-12-31T22:52:39+00:00"
 }

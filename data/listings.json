@@ -4684,7 +4684,7 @@
         "provenance": "https://adobe.wd5.myworkdayjobs.com/external_experienced",
         "scope": "2027 keyword search on this board."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": "curl: (22) The requested URL returned error: 503\n"
     },
     {
       "id": "advanced-micro-devices",
@@ -4933,8 +4933,8 @@
       "id": "analog-devices",
       "name": "Analog Devices",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "analogdevices.wd1.myworkdayjobs.com",
@@ -4946,7 +4946,7 @@
         "provenance": "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Associate-Machine-Learning-Engineer_R266607-1",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "anduril",
@@ -5674,8 +5674,8 @@
       "id": "ciena",
       "name": "Ciena",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "ciena.wd5.myworkdayjobs.com",
@@ -5687,7 +5687,7 @@
         "provenance": "https://ciena.wd5.myworkdayjobs.com/careers/job/Atlanta/WaveLogic-Software-Developer---New-Grad_R031608",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "cigna",
@@ -8100,8 +8100,8 @@
       "id": "northrop-grumman",
       "name": "Northrop Grumman",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "ngc.wd1.myworkdayjobs.com",
@@ -8113,7 +8113,7 @@
         "provenance": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Alabama-Huntsville/Associate-Software-Engineer---Software-Engineer_R10249088",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "norwegian-cruise-line-holdings",
@@ -8185,7 +8185,7 @@
         "provenance": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DGX-Cloud-AI-Infrastructure---New-College-Grad-2026_JR2026477",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": "curl: (22) The requested URL returned error: 429\n"
+      "error": "curl: (22) The requested URL returned error: 503\n"
     },
     {
       "id": "nvr-inc",
@@ -8714,8 +8714,8 @@
       "id": "resmed",
       "name": "ResMed",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "resmed.wd3.myworkdayjobs.com",
@@ -8727,7 +8727,7 @@
         "provenance": "https://resmed.wd3.myworkdayjobs.com/resmed_external_careers/job/San-Diego-CA-United-States/Associate-Software-Engineer_JR_053889-1",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "revvity",
@@ -9086,8 +9086,8 @@
       "id": "state-street-corporation",
       "name": "State Street Corporation",
       "coverage": "monitored",
-      "health": "healthy",
-      "verification_overdue": false,
+      "health": "failed",
+      "verification_overdue": true,
       "source": {
         "adapter": "workday",
         "host": "statestreet.wd1.myworkdayjobs.com",
@@ -9099,7 +9099,7 @@
         "provenance": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Junior-Software-Engineer_R-797359-2",
         "scope": "2027 keyword search on this board; untagged roles may be missed."
       },
-      "error": null
+      "error": "curl: (22) The requested URL returned error: 429\n"
     },
     {
       "id": "steel-dynamics",
@@ -10086,5 +10086,5 @@
       "error": null
     }
   ],
-  "snapshot_at": "2027-01-02T00:38:34+00:00"
+  "snapshot_at": "2027-01-02T07:10:02+00:00"
 }

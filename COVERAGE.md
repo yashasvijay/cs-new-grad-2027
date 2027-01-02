@@ -1,6 +1,6 @@
 # Employer coverage
 
-Snapshot: 2027-01-02T00:38:34+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
+Snapshot: 2027-01-02T07:10:02+00:00. Planned employers are not monitored. Current check timestamps are in the latest Actions health artifact.
 
 | Employer | Coverage | Source health | Overdue at snapshot |
 |---|---|---|---|
@@ -37,7 +37,7 @@ Snapshot: 2027-01-02T00:38:34+00:00. Planned employers are not monitored. Curren
 | Ametek | planned | not checked | True |
 | Amgen | planned | not checked | True |
 | Amphenol | planned | not checked | True |
-| Analog Devices | monitored | healthy | False |
+| Analog Devices | monitored | failed | True |
 | Anduril | monitored | healthy | False |
 | Anthropic | monitored | healthy | False |
 | Aon plc | planned | not checked | True |
@@ -112,7 +112,7 @@ Snapshot: 2027-01-02T00:38:34+00:00. Planned employers are not monitored. Curren
 | Chipotle Mexican Grill | planned | not checked | True |
 | Chubb Limited | planned | not checked | True |
 | Church & Dwight | planned | not checked | True |
-| Ciena | monitored | healthy | False |
+| Ciena | monitored | failed | True |
 | Cigna | planned | not checked | True |
 | Cincinnati Financial | planned | not checked | True |
 | Cintas | planned | not checked | True |
@@ -364,7 +364,7 @@ Snapshot: 2027-01-02T00:38:34+00:00. Planned employers are not monitored. Curren
 | Nordson Corporation | planned | not checked | True |
 | Norfolk Southern | planned | not checked | True |
 | Northern Trust | planned | not checked | True |
-| Northrop Grumman | monitored | healthy | False |
+| Northrop Grumman | monitored | failed | True |
 | Norwegian Cruise Line Holdings | planned | not checked | True |
 | Notion | monitored | healthy | False |
 | NRG Energy | planned | not checked | True |
@@ -426,7 +426,7 @@ Snapshot: 2027-01-02T00:38:34+00:00. Planned employers are not monitored. Curren
 | Regions Financial Corporation | planned | not checked | True |
 | Replit | monitored | healthy | False |
 | Republic Services | planned | not checked | True |
-| ResMed | monitored | healthy | False |
+| ResMed | monitored | failed | True |
 | Revvity | planned | not checked | True |
 | Robinhood | monitored | healthy | False |
 | Robinhood Markets | planned | not checked | True |
@@ -461,7 +461,7 @@ Snapshot: 2027-01-02T00:38:34+00:00. Planned employers are not monitored. Curren
 | Southwest Airlines | planned | not checked | True |
 | Stanley Black & Decker | planned | not checked | True |
 | Starbucks | planned | not checked | True |
-| State Street Corporation | monitored | healthy | False |
+| State Street Corporation | monitored | failed | True |
 | Steel Dynamics | planned | not checked | True |
 | Steris | planned | not checked | True |
 | Stripe | monitored | healthy | False |
